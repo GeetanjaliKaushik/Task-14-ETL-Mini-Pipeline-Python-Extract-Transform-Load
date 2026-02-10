@@ -1,0 +1,874 @@
+company,account_manager_flag,num_sites
+Harvey LLC,0,8
+Wilson PLC,0,11
+"Miller, Johnson and Wallace",0,12
+Smith Inc,0,10
+Love-Jones,0,9
+Kelly-Warren,0,8
+Reynolds-Sheppard,1,11
+Singh-Cole,1,9
+Lopez PLC,1,11
+Reed-Martinez,1,11
+"Briggs, Lamb and Mathews",1,8
+Figueroa-Maynard,1,11
+Abbott-Thompson,1,11
+"Smith, Kim and Marshall",1,13
+"Snyder, Lee and Morris",1,11
+Sanders-Pierce,1,12
+"Andrews, Adams and Davis",1,11
+"Morgan, Phillips and Harrell",0,12
+Villanueva LLC,0,8
+"Berry, Orr and Cabrera",1,8
+Parks-Bradley,0,11
+Olsen LLC,1,11
+"Clark, Campbell and Armstrong",1,11
+Dalton LLC,0,12
+"Thompson, Hansen and Sanchez",1,10
+"Yates, Martinez and Cox",0,11
+Reeves-Curtis,0,11
+Gates Ltd,0,11
+Dunlap and Sons,0,11
+"Taylor, Allen and Gardner",1,10
+Charles-Branch,1,8
+Barton Inc,1,10
+"Stevens, Harris and Greene",1,11
+"Fitzgerald, Sherman and Lowe",1,12
+Martin Ltd,1,11
+"Juarez, Pugh and Vargas",0,10
+Mckinney-Rogers,0,12
+"Lopez, Kelly and Armstrong",1,12
+"Wilkins, White and Martin",1,12
+"Evans, Logan and Wilson",0,12
+Clark-Kramer,0,12
+Brown-Richardson,1,8
+"Dunlap, Hughes and Taylor",1,10
+Brown-Bishop,1,9
+Evans LLC,0,12
+Williams-Hoffman,1,10
+Reed Ltd,0,12
+Ortiz Ltd,0,9
+"White, Vargas and Moore",0,10
+Mcdonald-Cooper,0,10
+"Carter, Murphy and Valenzuela",1,10
+"Knight, Hammond and Mccoy",1,10
+"Holland, Jones and Schmidt",1,9
+"Petersen, Howard and Bowen",0,11
+"Williams, Bautista and Carr",1,11
+Larson-Hall,0,12
+"Pierce, Peterson and Maldonado",1,10
+Walker-Baker,1,11
+Owens Group,0,14
+Hodges LLC,0,10
+Dixon-Love,0,9
+"Pittman, Watts and Fitzgerald",0,12
+"Martinez, Clark and Jackson",0,9
+Davis and Sons,0,11
+"Farley, Clark and Peterson",0,11
+"Butler, Harrison and Hall",1,10
+Watson-Hall,0,11
+"Bradley, Mejia and Williams",1,10
+Gray Inc,1,9
+Jordan-Murphy,1,10
+"Lynch, Padilla and Myers",0,11
+Baker Ltd,1,11
+Deleon Ltd,0,11
+"Keith, Richardson and Thomas",1,13
+"Hunter, Reyes and Rivera",0,12
+Jones LLC,0,11
+Patel PLC,1,9
+"Guzman, Johnson and Berry",1,11
+"Sanchez, Carter and Gross",1,10
+"Cole, Shelton and Atkinson",0,11
+Harrison-Ferrell,1,10
+"Davis, Cole and Thompson",1,10
+"Cochran, Molina and Higgins",0,9
+Tran-Rodriguez,0,11
+"Callahan, Hinton and Murray",1,13
+"Nelson, Ray and Johnson",0,10
+Franco-Jones,1,13
+Johnson-Walker,1,11
+Nelson LLC,0,11
+Munoz Ltd,0,14
+Carey Ltd,0,12
+Rosales Inc,1,10
+"Hughes, Evans and Richardson",1,10
+Russo-Rivas,1,12
+Fleming LLC,1,9
+Lee LLC,1,10
+Brown-Rangel,1,11
+Hunt PLC,1,9
+"Hatfield, Johnson and George",0,7
+Cross-Jones,1,11
+Shaw-Rivera,0,11
+Perry and Sons,1,11
+"Edwards, Webster and Gross",0,11
+"Santos, Hoffman and Harper",1,14
+Taylor-Vaughn,0,8
+Medina-Dominguez,0,9
+Taylor-Guerrero,0,9
+Ward-Bennett,0,9
+Curtis PLC,1,12
+Oconnell LLC,1,7
+Patrick Inc,1,14
+Shepherd LLC,0,12
+"Fisher, Torres and Ramsey",0,9
+Pruitt-Thompson,1,10
+Ingram-Swanson,0,12
+"Larson, Ross and Ward",1,13
+"Tate, Hall and Moreno",1,11
+Ramirez-Mendoza,0,10
+Garcia-Owens,1,10
+"Miranda, Summers and Moran",0,9
+"Griffin, Tucker and Lee",1,13
+Young-Dunn,0,13
+Lee-Aguilar,0,11
+Reyes PLC,0,9
+Cooke Ltd,0,9
+"Morris, Owens and Sullivan",1,10
+Martin-Harris,1,12
+"Robinson, Brown and Stephens",1,11
+Clark PLC,0,14
+"Young, Porter and Hill",1,10
+Thompson Group,1,12
+"Scott, Ward and Brown",1,10
+Harvey-Mcdowell,1,10
+Christensen-Mccann,0,10
+Obrien PLC,1,10
+White-Dennis,1,12
+Martinez Ltd,1,11
+Chambers-Simmons,1,11
+Jackson Group,1,11
+Campbell and Sons,0,6
+Moore LLC,1,10
+George Inc,0,12
+Evans-Wagner,1,11
+"Torres, Villanueva and Velasquez",1,13
+Bennett Inc,1,10
+Hanna-Leonard,0,11
+Reed-Fields,0,12
+Moore and Sons,1,12
+Petty and Sons,0,9
+Brown-Wagner,1,6
+Williams PLC,1,9
+"Bishop, Tran and Pope",0,7
+"White, Jones and Nelson",0,8
+Collins Ltd,1,8
+Torres Inc,1,7
+"Moore, Nichols and Miller",0,7
+"Barry, Jordan and Hall",0,8
+Davis-Travis,1,9
+"Ware, Williams and Hill",0,10
+Jimenez Group,0,7
+"Thompson, Shelton and Pena",0,10
+Webb PLC,1,9
+Lawson Inc,1,10
+"Murphy, Park and Boyer",0,10
+Holt-Rogers,0,5
+Rodriguez-Flynn,1,8
+Watts Ltd,0,10
+Forbes LLC,1,10
+Stewart Inc,0,9
+"Brown, Conner and Torres",1,9
+"Freeman, Lam and Jenkins",0,9
+Walters-Sanders,0,8
+"Powell, Erickson and Rush",0,8
+Mendoza Inc,0,8
+Young and Sons,1,8
+Harris Group,0,9
+Le LLC,0,6
+Everett-Taylor,0,10
+Soto PLC,0,10
+Taylor-Bradley,0,9
+"Klein, Dalton and Doyle",1,10
+Robinson-Koch,0,8
+Mills-Howe,1,9
+Taylor-Robbins,1,14
+Robinson Inc,1,7
+"Howe, Carpenter and Washington",0,11
+Martin and Sons,0,12
+Mcknight and Sons,0,10
+"Robertson, Young and Mcfarland",0,11
+Quinn and Sons,1,8
+Young-Newman,1,7
+Richardson-Keller,0,7
+Jimenez-Thompson,0,8
+Brown Inc,1,6
+"Doyle, Butler and Coleman",0,8
+Blackwell PLC,1,10
+Lewis Group,0,8
+Harvey-Mckay,0,9
+Bishop and Sons,0,10
+Snyder PLC,1,10
+"Carlson, King and Murray",0,8
+Clark LLC,0,8
+Garcia Group,1,8
+Murphy Inc,1,10
+"Schroeder, Hines and Thompson",1,8
+"Martinez, Ochoa and Jennings",1,8
+"Thompson, Rojas and Moore",0,6
+Ortiz-Nixon,0,7
+Price Group,0,10
+"Mann, Roberts and Hoffman",1,9
+Adams-Crawford,1,11
+"Walton, Barnes and Simon",0,7
+"Moreno, Green and Moreno",0,11
+Stewart-Nichols,1,10
+"Perez, Miller and Mcdowell",0,10
+Atkins Group,0,8
+Hood-Webb,0,8
+Mathews-Clark,0,11
+Ross Group,1,6
+Moore PLC,1,7
+Gonzalez LLC,1,4
+Schmidt Group,0,7
+"Henry, Warren and Lyons",0,8
+King-Rodriguez,0,10
+Hartman-Smith,0,8
+"Carlson, Guerra and Daniel",0,10
+"Ellis, Johnston and Sullivan",1,11
+"Washington, Watson and Jarvis",1,8
+Reid and Sons,1,8
+Turner and Sons,1,8
+"Brooks, Sutton and Castro",1,8
+"Lewis, West and Snyder",0,10
+"Pratt, Carter and Lopez",0,9
+"Crawford, Scott and Smith",1,8
+Morris Inc,0,9
+Hawkins-Mckay,0,8
+Wilkerson-Miller,1,6
+Friedman-Carroll,0,6
+"Santos, Hughes and Miller",1,7
+Anderson-Evans,0,10
+Larsen-Johnson,1,7
+Garcia LLC,0,6
+"Flores, Davis and Duncan",1,7
+"Smith, Simpson and Wolf",1,10
+Bates-Ramos,0,6
+Sanchez-Brown,1,8
+Harper-Noble,1,9
+"Moore, Donaldson and Stevens",0,8
+Clark Inc,0,9
+"Smith, Wright and Price",1,9
+"Harris, Mcdonald and Johnson",0,8
+Good Inc,0,9
+Sullivan-Weaver,1,6
+Patrick-Walker,0,10
+"West, Gonzales and Shields",1,8
+Guzman-Hunter,1,8
+"Santos, Jackson and Guerrero",0,10
+Stark-Clarke,0,7
+Smith-Alexander,0,7
+"Martin, White and Hernandez",0,8
+Vincent Group,1,11
+Taylor LLC,1,9
+Wise Inc,1,9
+Spencer and Sons,0,10
+Hernandez PLC,0,8
+Smith and Sons,0,7
+"Spencer, Young and Shaw",1,7
+"Oconnor, Hernandez and Bailey",1,8
+"Smith, Shelton and Williams",0,8
+Jones-Fisher,0,9
+"Patel, Smith and Campos",1,6
+Ibarra and Sons,1,8
+Garrett Ltd,1,9
+Garcia-Johnson,1,7
+Knight Inc,0,10
+Mathis Ltd,1,5
+"Adams, Dominguez and Vasquez",0,10
+"Lee, Daniels and Ryan",1,10
+"Herring, Lee and Taylor",0,7
+Rice PLC,0,8
+Schaefer-Berry,0,3
+"Gilbert, Bennett and Lindsey",1,8
+Cohen-Rodriguez,0,11
+Lynch-Davies,0,6
+Kelly Group,1,7
+Alexander-Reed,1,6
+"Martin, Flores and Graham",0,9
+"Schmidt, Johnston and Kaufman",1,10
+Nichols-Wade,1,6
+"Blanchard, Hawkins and Torres",1,9
+"Boyd, Jennings and Gutierrez",1,7
+Simmons Inc,0,5
+Bright PLC,1,7
+"Stewart, Sanchez and Valentine",1,6
+Stein PLC,1,9
+Rubio-Humphrey,0,9
+"Nichols, Carter and Goodman",0,8
+Sandoval-Mcgrath,1,8
+Thomas-Curtis,0,6
+Thompson-Elliott,1,7
+Williams-Charles,1,9
+"Jones, Reyes and Cross",1,8
+Cowan Inc,1,7
+Cortez Inc,1,10
+"Rodriguez, Moore and Cunningham",1,8
+Bennett Ltd,0,7
+Cantu Inc,0,9
+"Charles, Cruz and Marshall",0,5
+"Dunn, Hopkins and Adams",1,9
+Butler-Alexander,1,7
+"Carr, Esparza and Flores",0,8
+Williams Ltd,1,10
+Knight-Price,1,7
+"Norris, Chavez and Martinez",0,8
+Casey-Stevens,1,9
+Lawson-Jones,1,9
+"Carlson, Ramos and Johnson",1,5
+"Smith, Stein and Mueller",1,7
+Stone PLC,1,7
+Howell-Valdez,1,8
+Moreno-Sharp,0,8
+"Wright, Myers and Garcia",0,8
+"Frank, Knox and Robinson",0,7
+Mueller LLC,1,7
+Bell-Kelly,0,11
+Brown-Estrada,1,9
+Huynh Inc,0,10
+"Hoffman, Leach and Smith",1,7
+Gordon-Pruitt,0,7
+Hall-Branch,1,11
+"Anderson, Brown and Montes",0,8
+Alexander LLC,1,8
+Austin Ltd,0,7
+Silva-Guerra,1,9
+Smith-Hawkins,0,5
+Zhang-Brown,1,9
+Anderson Group,1,8
+Robertson-Nelson,0,7
+Lee Inc,0,7
+"Davis, Mccormick and Carson",1,8
+"Jones, Black and Schneider",1,8
+Dunn LLC,0,12
+"Wilson, Collins and Lee",1,6
+Jenkins-Johnson,0,9
+"Anderson, Webb and Gordon",0,8
+"Hernandez, Peck and Martin",1,9
+"Sutton, Black and Tate",0,8
+"Smith, Moran and Gonzales",0,10
+Wright Group,0,10
+Powell-Medina,0,8
+"Wiley, Macdonald and Lewis",1,7
+"Galloway, Thornton and Diaz",1,7
+Miller LLC,0,7
+"Navarro, Williams and Escobar",1,8
+"Briggs, Cross and Norris",0,7
+"Thompson, Mendez and Morales",0,8
+Steele LLC,1,7
+Munoz-Pearson,1,8
+Morgan-Garcia,0,9
+Newman-Phillips,0,9
+"Peters, Rodriguez and Smith",0,8
+"Jacobs, Martinez and Bond",1,7
+"Gonzalez, Willis and Moody",0,7
+"Williams, Wilcox and Mitchell",1,6
+Lawson-Carter,0,9
+Hall-Butler,1,9
+Wright Ltd,0,9
+Davis Ltd,1,6
+"Bruce, Craig and Fletcher",1,10
+"Allen, Hernandez and Bryant",0,8
+Cole-Hartman,0,12
+Gallagher-Foster,1,10
+"Hernandez, Middleton and Brewer",1,6
+Jackson-Terry,0,7
+"Reeves, Flores and Bauer",1,9
+Aguirre LLC,1,9
+"Newton, Shepard and Berg",1,7
+Herrera-Dodson,1,9
+Fischer-Garrison,0,10
+"Hatfield, Lane and Solomon",0,10
+"Johnson, Fields and Anderson",0,11
+"Coffey, Lopez and Taylor",1,9
+"Turner, Hodges and Turner",0,10
+"Taylor, Reynolds and Hoffman",0,11
+Mueller Ltd,1,9
+"Snow, Martin and Fowler",1,6
+"Barron, Tapia and Black",0,9
+Morrison-Pennington,0,8
+Lewis LLC,0,9
+"Conner, Munoz and Wilson",1,9
+Fischer PLC,0,8
+"Bautista, Strong and Campbell",1,10
+"Hall, Taylor and Charles",0,11
+Campbell-Davenport,0,7
+Garrett-Turner,0,8
+Davis-Bass,1,6
+Schultz-Newman,1,8
+Davies-Braun,0,7
+Hughes Ltd,1,9
+Garcia Ltd,1,6
+King-Frye,1,9
+Peterson PLC,0,4
+Taylor-Cain,0,9
+"Alexander, Goodwin and Johnson",0,8
+"Cervantes, Rice and Strickland",1,8
+Moore-Johnson,1,7
+Spencer Group,0,6
+"Serrano, Moss and Bass",0,9
+Boyd-King,1,10
+Smith Group,1,6
+Chambers-Wyatt,0,9
+Williamson-Walker,1,9
+"Smith, Diaz and Warren",1,5
+Velasquez PLC,0,7
+Nelson PLC,0,6
+"Carroll, Green and Jones",1,8
+Powers Ltd,1,7
+"Roberts, Edwards and Young",1,9
+Hancock LLC,0,9
+Morales PLC,1,6
+"Green, Jackson and Green",1,9
+Maldonado-Goodwin,0,7
+Williams Group,1,7
+Andrade-Cook,1,11
+Nguyen Ltd,0,9
+Cole-Johnson,1,9
+Garza PLC,0,7
+Clements-Summers,0,9
+"Carter, Brown and Richards",1,8
+Hall PLC,1,6
+Garza-Alexander,1,9
+"Gray, Campbell and Chandler",0,9
+Barnett-Herrera,0,10
+"Gutierrez, Garcia and Miller",0,9
+Nelson-Murray,1,9
+"Clayton, Ferrell and Gaines",0,6
+"Douglas, Briggs and Sawyer",1,6
+Scott and Sons,0,8
+"Cunningham, Jackson and Schultz",1,6
+"Smith, Harris and Black",1,10
+"Garcia, Hansen and Austin",1,9
+"Gonzalez, Castro and Martinez",0,6
+Martinez Inc,0,7
+Mosley Ltd,0,8
+Powell-Parker,1,11
+Lawrence and Sons,0,8
+Ortega Group,0,9
+Wright PLC,0,6
+"Graham, Jones and Gonzalez",0,8
+Garza LLC,0,8
+"Callahan, Miller and Wallace",0,7
+Braun-Cook,1,9
+"Barry, Brown and Smith",1,9
+Lawrence-Johnson,0,5
+"Austin, Roberts and Cox",1,10
+Marshall-Ho,0,6
+"Jennings, Stout and Spencer",1,11
+"Sherman, Lopez and Moran",1,9
+Reyes-Crawford,1,8
+Mullen and Sons,1,10
+"Lewis, Green and Garcia",0,7
+Sanchez-Cardenas,0,8
+Finley-Moore,0,8
+Nguyen-Wright,1,9
+Norman-Holloway,1,8
+"Rivera, Perkins and Brown",1,8
+Reeves-Scott,1,8
+Ingram LLC,1,8
+Cruz and Sons,1,10
+Wright-Olson,0,8
+Weaver Inc,0,8
+Morris-Williams,0,8
+Glenn-Nguyen,0,8
+Smith-Lewis,0,11
+David-Woods,1,8
+Moran Inc,1,8
+Hardin Group,0,7
+Mitchell-Clark,0,8
+Morales-Miles,0,9
+"Ellison, Pace and Vaughan",1,6
+Acosta PLC,1,9
+"Smith, Burke and Gonzales",0,8
+"Campbell, Moore and Garrett",1,10
+Day LLC,1,8
+Villarreal-Ellis,1,7
+"Jacobs, Arnold and Schwartz",0,9
+Sims and Sons,0,7
+King-Atkinson,0,5
+"Simpson, Byrd and Miller",1,9
+Patton Group,0,11
+Dixon PLC,1,7
+"Gutierrez, Jones and Winters",0,7
+"Anderson, Miller and Wilson",0,9
+Cantrell-Paul,0,6
+"Carpenter, Johnson and Krueger",0,8
+Mann Ltd,0,7
+"Clark, Reid and Gardner",1,9
+"Sellers, Hendrix and Gonzales",0,7
+Brown-Weaver,0,8
+Flores-Ochoa,1,11
+Jones Inc,0,9
+"Jennings, Gates and Villarreal",1,9
+Berg PLC,0,8
+Richardson LLC,1,8
+Butler PLC,1,9
+Morris LLC,0,9
+Knox-Davis,1,7
+Thornton Inc,0,7
+Harris-Pratt,1,9
+"Thomas, Powers and Price",1,9
+"Bates, Montgomery and Rodriguez",0,8
+Zimmerman Group,0,8
+Mullins Ltd,1,8
+Olson-Davis,1,11
+Garcia-Mckinney,0,8
+Clarke-Gonzalez,0,9
+Hoffman Ltd,0,7
+"Cooper, Cohen and Knight",0,8
+Hunt-Whitaker,1,8
+Fisher-Hamilton,1,7
+"Davenport, Miller and Murphy",1,9
+Walker-Harris,0,6
+Hall LLC,1,9
+Nguyen PLC,1,7
+Conner LLC,1,8
+"Hill, Abbott and Wu",1,12
+"Jensen, Morton and Edwards",1,8
+Smith-Carroll,0,7
+Lee-Roman,1,6
+Richardson Inc,1,5
+Cook LLC,1,8
+"Cruz, Russell and Boyd",0,8
+Grimes Inc,1,9
+"Fernandez, Rodgers and Miller",0,10
+"Cooper, Mcguire and Nguyen",0,7
+Anderson PLC,1,7
+"Richmond, Daniels and Lee",0,9
+"Richard, Flores and Walsh",1,8
+"Martinez, Gonzales and Williams",0,7
+"Bowman, White and Shepherd",0,6
+Jacobson PLC,0,7
+Willis-Bradshaw,1,6
+French and Sons,1,9
+Dominguez-Fischer,1,10
+Brock-Lee,0,8
+Sullivan-Ramsey,1,8
+Estrada-Golden,0,7
+Montgomery-Edwards,0,7
+"Butler, Riggs and Brown",1,10
+Schmidt-Schroeder,0,8
+Green LLC,0,8
+Williams and Sons,0,8
+"Harris, Carter and Brown",1,7
+"Johnson, Brown and Frazier",1,9
+Houston-Cuevas,1,7
+"Silva, Wolfe and Ross",0,8
+Campbell-Willis,0,10
+"Carr, Mills and Wilson",0,9
+Carter-Novak,0,9
+Rogers-Davis,0,11
+"Cruz, Moore and Olsen",0,10
+Bailey LLC,0,10
+Jenkins and Sons,1,11
+Brooks Inc,0,7
+Mata LLC,1,10
+Pittman Inc,0,8
+Francis-Powers,1,7
+Hall Ltd,0,8
+"Davis, Curry and Wallace",0,6
+Smith Ltd,0,9
+Johnson-Rodriguez,0,8
+"Graham, Wilson and Rios",0,8
+Pearson-Gonzales,0,10
+Davidson Group,0,7
+Friedman-Smith,0,9
+Chavez-Patterson,0,9
+Williams LLC,1,7
+Thompson-Mcdonald,0,7
+Vang-Stewart,1,7
+Kramer PLC,1,6
+"Taylor, Johnson and George",1,8
+Davis Inc,0,10
+"Woods, Herrera and Fritz",1,8
+Schroeder-Phillips,0,8
+Davis Group,0,8
+Graham LLC,0,10
+Murray Inc,1,9
+Daniels LLC,0,9
+Vaughan Group,0,7
+"Ross, Martinez and Dawson",0,8
+"Ryan, Mcdonald and Garcia",1,8
+Mills Group,0,9
+Clark Group,0,9
+"Horton, Byrd and Hernandez",1,9
+Vega-Moss,1,8
+Miller-Wagner,0,8
+"Harvey, Thompson and Moss",1,8
+Diaz-Osborne,0,11
+Armstrong-Hicks,0,5
+"Martin, Dickerson and Roberson",0,10
+Clark and Sons,1,9
+"Wade, Rowland and Jenkins",1,7
+"Hurley, Moody and Gomez",0,8
+Wilson LLC,1,9
+Long-Williams,0,7
+"Campbell, Williams and Mccarty",0,9
+Todd LLC,1,7
+Ray-Rodriguez,0,11
+White Group,0,9
+Porter-Dunn,1,8
+Hawkins-Escobar,1,10
+Hamilton PLC,0,7
+"Cooper, Martin and Reid",1,9
+Garza Inc,0,9
+Stanley and Sons,0,10
+Gomez-Petersen,1,9
+"Chan, Patterson and Smith",1,7
+Martinez PLC,0,8
+Green PLC,1,7
+"Williams, Mcintyre and Burns",0,7
+Yu-Murillo,0,9
+Miranda-Sloan,0,7
+Pierce and Sons,0,9
+Morgan and Sons,1,9
+Martin-Cobb,0,8
+Jones and Sons,1,8
+"Gonzalez, Abbott and Lane",1,8
+Blackburn-Bush,0,11
+Bates and Sons,1,8
+"Parker, Hoffman and Pugh",0,9
+Phillips-Peters,0,11
+"Thompson, Vaughan and House",1,7
+Beltran Group,0,8
+Parker PLC,1,5
+Miller-Morgan,0,7
+"Chapman, Howard and Campos",0,8
+Patterson LLC,1,6
+"Campbell, Velasquez and Porter",0,9
+"Mendez, Harris and Gordon",0,10
+"Riddle, Baldwin and Brown",0,9
+Kennedy and Sons,0,10
+Stewart-Lopez,0,5
+Neal and Sons,0,10
+Ramos PLC,0,8
+"Rocha, Wagner and Chandler",1,10
+Warner-Welch,1,8
+Bradley-White,0,10
+Robinson-Perez,0,12
+Haley Inc,0,9
+Mccarty-Stevens,0,8
+Anderson-Palmer,1,9
+Nguyen-Grant,1,8
+King LLC,1,7
+Rodriguez Group,0,8
+"Zuniga, Clark and Shaffer",0,7
+Hall Inc,0,5
+Pollard-Lambert,1,9
+Frazier and Sons,0,9
+"Thomas, Marks and Hurst",0,8
+"Miller, Gardner and Harris",0,8
+Hunter LLC,0,8
+Rodriguez Inc,0,9
+"Smith, Marshall and Conway",0,7
+"Johnson, Mills and Murphy",0,9
+"Jordan, Guerrero and Hoffman",0,9
+"Rodriguez, Mcguire and Johnson",0,7
+Rodriguez PLC,1,9
+Sawyer and Sons,1,6
+Bailey-Rose,0,11
+"Wise, Nichols and Allen",1,8
+Lee and Sons,0,6
+Porter-Johnson,1,8
+Castro-Kline,0,10
+Hernandez Ltd,1,7
+"Sanchez, Ferguson and Ramos",0,7
+Lee Ltd,1,10
+"Murphy, Davis and Zimmerman",0,11
+Austin LLC,0,8
+"Smith, Salazar and Ward",1,9
+"Smith, Oconnor and Brown",1,9
+"Harrison, Cox and Russell",0,8
+Clark-Dawson,1,10
+Hayes-Hill,0,10
+Walker Ltd,0,8
+Copeland Inc,0,8
+Riley Group,1,9
+"Dougherty, Guzman and Martin",1,7
+Watkins-Gill,1,8
+Roberson Group,0,8
+Allen LLC,1,9
+"Johnson, Myers and Martinez",1,8
+"Phillips, Shepherd and Davis",0,6
+Gutierrez-Doyle,0,10
+Cannon-Blevins,0,9
+Brown LLC,1,9
+Tran-Morris,1,9
+"Ballard, Underwood and Brown",0,9
+Walker and Sons,1,10
+Valdez Group,0,11
+Allen PLC,1,9
+Lane and Sons,1,9
+"Arnold, Skinner and Strickland",0,6
+Sweeney-Hall,0,7
+"Carter, Johnson and Franklin",1,8
+Brown-Coleman,0,9
+Lewis-Wilson,1,7
+Shaw-Jackson,0,8
+Parrish LLC,0,7
+Yang Ltd,0,8
+"Conner, Brown and Johnson",0,10
+"Smith, Anderson and Reyes",0,10
+Woods-Durham,1,9
+Jensen-Smith,0,8
+Morris Group,1,8
+Neal Inc,0,9
+Zamora-Cherry,1,6
+Gamble Ltd,1,10
+Carr and Sons,0,9
+Barrett-Carrillo,0,9
+"Kennedy, Flores and Morris",1,10
+"May, King and Murray",0,6
+Martinez-Roberts,0,11
+"Patterson, Clark and Garrison",1,7
+"Chandler, Rivera and Fleming",0,10
+"Arellano, Smith and Lang",1,6
+"Bishop, Edwards and Webb",0,7
+Carrillo-Potts,1,10
+Lopez-Nelson,0,8
+Welch-Houston,0,8
+Graham-Allen,0,8
+Garcia-Moore,0,9
+Johnson Group,1,9
+"Hill, Roberts and Melendez",0,5
+Caldwell-Vargas,0,6
+Johnston Group,1,7
+"Gonzalez, Gilbert and Wall",0,7
+Miller-Ramirez,1,10
+Martin PLC,1,8
+Woodward-Bruce,1,8
+Mcneil-Hayes,1,8
+Li Ltd,0,5
+Johnson-Nelson,1,6
+Avery Inc,0,7
+"Hall, Hernandez and Palmer",0,7
+"Anthony, Walter and Moore",0,7
+"Bryan, Small and Meyer",0,8
+Ford LLC,1,8
+Arnold-Mitchell,1,7
+Wade-Parker,0,10
+Carroll Ltd,0,8
+Taylor-Patel,1,7
+Robinson PLC,1,7
+"Carpenter, Tran and Nelson",1,7
+"Chavez, Ross and Howard",1,8
+Dawson-Porter,1,7
+Tucker PLC,1,8
+"Steele, Nguyen and Lewis",0,8
+Tucker Inc,0,7
+Jenkins Group,1,7
+Patel-Frederick,0,7
+Weiss-Kelly,1,6
+Carlson-Johnson,0,8
+Baker-Rios,1,10
+Lutz Inc,1,11
+"Benitez, Durham and Lee",0,8
+"Williams, Huffman and Gibson",1,10
+"Shaw, Williams and Andrade",1,9
+Bates-Underwood,0,5
+Smith PLC,1,9
+Wang and Sons,0,9
+Thornton and Sons,0,7
+"Nash, Grant and Chen",1,7
+"English, King and Green",0,9
+Watts-Kennedy,1,8
+Anthony-Wood,1,8
+"Lawson, Lee and Robertson",1,7
+"Washington, Mcdaniel and Lambert",0,5
+Campbell-Moore,1,8
+Ayers Ltd,0,9
+Taylor Group,0,9
+"Leonard, Martinez and Bush",1,9
+"Thompson, Bailey and Hernandez",0,9
+Jackson-Garcia,0,6
+"Fisher, Moore and Miles",1,5
+"Matthews, Burns and Miller",1,8
+"Monroe, Ferguson and White",1,8
+Leblanc-Torres,0,8
+Harris Inc,1,8
+Castro PLC,0,6
+"Osborne, Bailey and Lam",0,10
+"Aguilar, Kelly and Fuentes",0,7
+Jones-Meyers,0,8
+Ballard-Allen,0,8
+Moreno-Jacobs,0,9
+Underwood-Alvarado,0,10
+Kelly-Greene,0,7
+White-Thomas,1,10
+Roberts-Schaefer,0,8
+Guzman Group,1,7
+Adams-Gibbs,0,8
+Johnson-Conley,0,6
+"Huff, Rowland and Taylor",1,11
+Kelly Ltd,1,8
+"Macias, Mcpherson and Rowe",1,8
+Ayers-White,0,8
+Simmons and Sons,1,9
+Evans and Sons,0,6
+Sims-Cole,1,3
+Sanchez LLC,0,10
+"Smith, Wilson and Reeves",0,7
+Daniels PLC,0,7
+"Villanueva, Woods and Johnson",0,7
+Hernandez-Montgomery,0,11
+Gardner PLC,0,6
+"Parker, Salas and Martinez",1,8
+Nguyen-Pratt,0,9
+Trevino LLC,0,9
+Cannon Inc,1,7
+"Alvarado, Davis and Johnson",0,10
+Scott PLC,1,9
+"Brown, Johnson and Fowler",0,7
+Larsen PLC,1,10
+Hunt-Jarvis,0,9
+"Johns, Ross and Harris",0,11
+"Roberts, Delgado and Burch",1,9
+"Allen, Parker and Washington",1,8
+Mcintosh LLC,0,6
+"Lee, Valencia and Wood",1,8
+"Gutierrez, Gray and Morris",0,10
+"Hays, Henson and Shelton",1,8
+Price-Webb,0,10
+Hall-Berger,1,6
+Barrera-Hamilton,0,9
+Moore-Rios,0,7
+"Wright, Lambert and Mcknight",0,8
+"Gonzales, Fuller and Cole",1,7
+"Peterson, Morgan and Wilson",0,11
+Welch-Larsen,1,10
+"Johnson, Ingram and Hart",0,9
+Warner Group,0,6
+"Rodriguez, Acosta and Guerra",1,10
+Vargas and Sons,1,6
+Jackson Ltd,0,7
+Smith LLC,1,7
+Thompson-Savage,1,7
+"Smith, Phillips and Smith",1,8
+Frey-Burke,0,6
+"Gibson, Frost and Rivera",1,8
+Stephens-Chavez,0,10
+Williams-Johnson,1,8
+Mitchell-Adams,1,5
+Price-Ramirez,0,11
+Hall Group,1,6
+"Olson, Ortega and Hester",0,8
+"Steele, Bates and Lane",0,7
+Shaw LLC,0,5
+"Cruz, Carter and Washington",1,7
+Williams-Moreno,1,5
+Barker Ltd,0,9
+French-Miller,0,7
+"Jones, Collins and Adams",0,9
+Mckinney-Thompson,0,8
+"Douglas, Fleming and Munoz",1,11
+"Mosley, Tate and Blankenship",1,9
+"Jordan, Beasley and Moore",0,8
+Santiago-Waller,0,6
+"Little, White and Davis",0,4
+Ewing Group,1,8
+Gomez-Clarke,0,8
+Chavez-Howard,1,8
+Evans-Lucero,1,8
+Schneider-Smith,0,4
+Robles-Abbott,1,10

@@ -1,0 +1,901 @@
+names,company,total_purchase,avg_purchase_per_year,high_value_customer,churn_flag
+Cameron Williams,Harvey LLC,11066.8,1532.7977839335178,1,1
+Kevin Mueller,Wilson PLC,11916.22,1833.2646153846154,1,1
+Eric Lozano,"Miller, Johnson and Wallace",12884.75,1931.7466266866568,1,1
+Phillip White,Smith Inc,8010.76,1193.8539493293592,0,1
+Cynthia Norton,Love-Jones,9191.58,1653.1618705035971,0,1
+Jessica Williams,Kelly-Warren,10356.02,2022.66015625,1,1
+Eric Butler,Reynolds-Sheppard,11331.58,2166.650095602294,1,1
+Zachary Walsh,Singh-Cole,9885.12,1428.485549132948,0,1
+Ashlee Carr,Lopez PLC,14062.6,2575.5677655677655,1,1
+Jennifer Lynch,Reed-Martinez,8066.94,1134.590717299578,0,1
+Paula Harris,"Briggs, Lamb and Mathews",11575.37,2217.503831417625,1,1
+Bruce Phillips,Figueroa-Maynard,8771.02,1320.936746987952,0,1
+Craig Garner,Abbott-Thompson,8988.67,1857.163223140496,0,1
+Nicole Olson,"Smith, Kim and Marshall",8283.32,1624.1803921568628,0,1
+Harold Griffin,"Snyder, Lee and Morris",6569.87,1527.8767441860466,0,1
+James Wright,Sanders-Pierce,10494.82,1541.0895741556535,1,1
+Doris Wilkins,"Andrews, Adams and Davis",8213.41,1117.4707482993197,0,1
+Katherine Carpenter,"Morgan, Phillips and Harrell",11226.88,1389.4653465346535,1,1
+Lindsay Martin,Villanueva LLC,5515.09,805.1226277372264,0,1
+Kathy Curry,"Berry, Orr and Cabrera",8046.4,1414.1300527240771,0,1
+Dean Miller,Parks-Bradley,9771.22,1681.7934595524957,0,1
+Kevin Ramos,Olsen LLC,12217.95,2110.181347150259,1,1
+Jennifer Wood,"Clark, Campbell and Armstrong",9381.12,1383.6460176991152,0,1
+Paul Walker,Dalton LLC,10474.94,1636.709375,1,1
+Lindsey Day,"Thompson, Hansen and Sanchez",11158.5,2295.9876543209875,1,1
+Steven Hernandez,"Yates, Martinez and Cox",8207.1,1926.549295774648,0,1
+Danielle Kirk,Reeves-Curtis,12403.81,2806.29185520362,1,1
+Troy Oliver,Gates Ltd,10041.13,1319.4651773981602,0,1
+Darlene Evans,Dunlap and Sons,12721.55,2455.8976833976835,1,1
+Mrs. Sarah Morales,"Taylor, Allen and Gardner",8284.89,1479.4446428571428,0,1
+Laura Pierce,Charles-Branch,10661.48,2066.178294573643,1,1
+Carla Ball,Barton Inc,10793.11,2321.0989247311827,1,1
+Robert Hill,"Stevens, Harris and Greene",9322.44,3465.5910780669146,0,1
+Joseph Harrell,"Fitzgerald, Sherman and Lowe",9814.22,1800.7743119266054,0,1
+Tammy Shepherd,Martin Ltd,11740.0,2362.1730382293763,1,1
+Kelly Carroll,"Juarez, Pugh and Vargas",14383.36,1834.6122448979593,1,1
+Heidi Munoz,Mckinney-Rogers,11887.39,2039.0034305317322,1,1
+Thomas Sawyer,"Lopez, Kelly and Armstrong",10367.08,1607.2992248062014,1,1
+Erin Rivera,"Wilkins, White and Martin",8198.06,1626.5992063492063,0,1
+Raymond Berry,"Evans, Logan and Wilson",7777.37,1616.91683991684,0,1
+Patrick Bell,Clark-Kramer,11699.26,1673.7138769670958,1,1
+Jason Jones MD,Brown-Richardson,16838.94,2528.369369369369,1,1
+Jermaine Johnson,"Dunlap, Hughes and Taylor",10484.33,1186.0101809954751,1,1
+George Archer,Smith Inc,8736.06,1585.491833030853,0,1
+Richard Fields,Brown-Bishop,10850.78,1927.3143872113678,1,1
+Amanda Roberts,Evans LLC,8601.01,1522.3026548672565,0,1
+David Kennedy,Williams-Hoffman,11170.06,1439.4407216494844,1,1
+Adam Waters,Reed Ltd,11185.62,1786.8402555910545,1,1
+Patricia Elliott,Ortiz Ltd,9793.42,1637.695652173913,0,1
+Summer Haley,"White, Vargas and Moore",12524.68,2094.4280936454848,1,1
+Brittany Jackson,Mcdonald-Cooper,12682.9,2769.192139737991,1,1
+Shawn Chavez,"Carter, Murphy and Valenzuela",14036.28,1936.0386206896553,1,1
+Laura Fleming,"Knight, Hammond and Mccoy",10179.92,1705.1792294807371,1,1
+Marcus Garza,"Holland, Jones and Schmidt",12772.72,1977.2012383900928,1,1
+Heather Murphy,"Petersen, Howard and Bowen",12122.19,1609.8525896414342,1,1
+Jeffrey Hill,"Williams, Bautista and Carr",9922.3,1957.0611439842207,0,1
+Amy Griffin,Larson-Hall,4771.65,1265.6896551724137,0,1
+Michelle Hill,"Pierce, Peterson and Maldonado",10827.96,2578.085714285714,1,1
+David Rodriguez,Walker-Baker,8642.01,1815.5483193277312,0,1
+Daniel Bartlett,Owens Group,6749.49,1147.8724489795918,0,1
+Cheyenne Rogers,Evans LLC,6447.99,1168.1141304347827,0,1
+Seth Lopez,Hodges LLC,11091.21,1879.866101694915,1,1
+Brittany Hopkins,Dixon-Love,5024.52,619.5462392108509,0,1
+Carla Patterson,"Pittman, Watts and Fitzgerald",12376.37,2059.296173044925,1,1
+Michelle Holloway,"Martinez, Clark and Jackson",12458.8,2471.9841269841268,1,1
+Kenneth Bryant,Davis and Sons,7222.35,1126.7316692667707,0,1
+Cody Williams,"Farley, Clark and Peterson",11758.69,1687.0430416068868,1,1
+Lori Ross,"Butler, Harrison and Hall",8772.0,1364.2301710730949,0,1
+David Montes,Watson-Hall,7351.38,1276.28125,0,1
+Robin Rowe,"Bradley, Mejia and Williams",7960.64,2926.705882352941,0,1
+Amber Spears,Gray Inc,13365.66,1598.7631578947369,1,1
+Kathy Johnson,Jordan-Murphy,8617.98,1389.9967741935484,0,1
+Thomas Rose,"Lynch, Padilla and Myers",11849.13,1742.5191176470587,1,1
+Sandra Williams,Baker Ltd,11145.95,1898.7989778534925,1,1
+Nathan Murphy,Deleon Ltd,9577.42,1634.372013651877,0,1
+Ryan Weaver,"Keith, Richardson and Thomas",10110.4,1749.2041522491347,1,1
+Jennifer King,"Hunter, Reyes and Rivera",8024.08,1966.686274509804,0,1
+Theresa Berry,Jones LLC,8563.24,1618.7599243856332,0,1
+Robin Burke,Patel PLC,9403.58,1564.6555740432614,0,1
+Todd Thompson,"Guzman, Johnson and Berry",12520.53,1987.3857142857144,1,1
+John Thomas,"Sanchez, Carter and Gross",13655.59,6661.263414634147,1,1
+Timothy Johnston,"Cole, Shelton and Atkinson",12680.46,2141.9695945945946,1,1
+Sarah Holloway,Harrison-Ferrell,8429.65,1187.274647887324,0,1
+Scott Chambers,"Davis, Cole and Thompson",11424.0,1910.3678929765886,1,1
+Kathryn Ponce,"Cochran, Molina and Higgins",13725.55,2696.571709233792,1,1
+Patrick Robinson,Tran-Rodriguez,7396.1,1799.5377128953771,0,1
+Laurie Green,"Callahan, Hinton and Murray",8100.43,1646.428861788618,0,1
+Amber Hobbs,"Nelson, Ray and Johnson",10400.88,1780.972602739726,1,1
+Tina King,Franco-Jones,8625.96,1375.7511961722487,0,1
+David Hess,Johnson-Walker,5192.38,1068.3909465020577,0,1
+Jose Lee,Nelson LLC,12455.38,3820.6687116564417,1,1
+Brian Young,Munoz Ltd,10522.21,1451.3393103448275,1,1
+Erica Flores,Carey Ltd,9624.18,1740.358047016275,0,1
+Brenda Hall,Rosales Inc,11628.1,1702.5036603221083,1,1
+Dakota Williams,"Hughes, Evans and Richardson",13190.3,1787.3035230352302,1,1
+Tammy Reed,Russo-Rivas,13173.8,2071.3522012578615,1,1
+Devin Cook,Fleming LLC,8688.17,1524.240350877193,0,1
+Joseph Mitchell,Lee LLC,11434.61,1343.6674500587544,1,1
+Brett Allen MD,Brown-Rangel,12309.39,2693.5207877461703,1,1
+Daniel Bates,Hunt PLC,10744.14,1500.5782122905027,1,1
+Chelsea Ward,"Hatfield, Johnson and George",12104.25,2065.5716723549485,1,1
+Ryan Richardson,Cross-Jones,11599.27,2426.625523012552,1,1
+Stephen Callahan,Shaw-Rivera,6635.19,993.2919161676647,0,1
+Mrs. Melinda Davila,Perry and Sons,10978.16,1579.5913669064748,1,1
+Carla Howell,"Edwards, Webster and Gross",13743.27,1761.9576923076925,1,1
+Eric Kelley,"Santos, Hoffman and Harper",10271.19,1934.3107344632772,1,1
+Randy Hayes,Taylor-Vaughn,6715.23,1614.2379807692307,0,1
+Jeffrey Glenn,Medina-Dominguez,10199.44,1761.5613126079447,1,1
+Megan Tucker,Taylor-Guerrero,11386.56,1290.9931972789116,1,1
+Michael Acosta,Ward-Bennett,12112.53,1656.980848153215,1,1
+Eileen Reyes,Curtis PLC,9228.84,1744.5822306238185,0,1
+Mr. Jerome Dawson,Oconnell LLC,6330.43,1165.8250460405159,0,1
+Katie Sutton,Patrick Inc,11611.51,2058.7783687943265,1,1
+Dr. Kylie Mccann,Shepherd LLC,8397.41,1502.2200357781753,0,1
+Jose Kelly,"Fisher, Torres and Ramsey",9714.47,1704.2929824561402,0,1
+Nicholas Levy,Pruitt-Thompson,11602.11,2189.0773584905664,1,1
+Jennifer Carrillo,Ingram-Swanson,12871.79,2774.0926724137935,1,1
+April Freeman,"Larson, Ross and Ward",9923.79,2089.218947368421,0,1
+Hunter Rivera,"Tate, Hall and Moreno",8787.39,1621.2896678966788,0,1
+Travis Ellis,Ramirez-Mendoza,12200.31,1842.9471299093655,1,1
+Tommy Frey,Garcia-Owens,8825.87,983.9319955406912,0,1
+Nicole Friedman,"Miranda, Summers and Moran",8615.52,1165.8349120433018,0,1
+James Newman,"Griffin, Tucker and Lee",9766.95,2127.8758169934645,0,1
+Stephanie Gonzales,Young-Dunn,11550.29,1787.9705882352944,1,1
+Mary Aguilar,Lee-Aguilar,6244.75,1345.8512931034484,0,1
+Jordan Owens,Reyes PLC,9459.52,1653.7622377622379,0,1
+Devin Wilson,Cooke Ltd,11222.48,2280.991869918699,1,1
+Samantha Fisher,"Morris, Owens and Sullivan",14693.45,2096.0699001426533,1,1
+Monique Medina,Martin-Harris,15005.43,2847.3301707779888,1,1
+Nathan Gross,"Robinson, Brown and Stephens",10276.33,1571.3042813455656,1,1
+Douglas Joseph,Clark PLC,8474.11,1282.0136157337367,0,1
+Elizabeth Moore,"Young, Porter and Hill",8235.74,1328.3451612903225,0,1
+Adam Gomez,Thompson Group,6495.01,1166.0700179533214,0,1
+Timothy Harvey,"Scott, Ward and Brown",8099.29,1430.969964664311,0,1
+Adam Strong,Harvey-Mcdowell,11775.75,2438.0434782608695,1,1
+Charles Whitney,Christensen-Mccann,8667.02,1270.824046920821,0,1
+Lisa Davis,Obrien PLC,9000.31,1327.4793510324482,0,1
+Jacob Escobar,White-Dennis,14398.89,2599.07761732852,1,1
+Douglas Padilla,Martinez Ltd,10863.05,1943.3005366726295,1,1
+Russell Bauer,Chambers-Simmons,7287.57,986.1393775372125,0,1
+Jessica Horton,Jackson Group,6992.09,1022.2353801169592,0,1
+Alexis Hill,Campbell and Sons,6351.79,1083.9232081911262,0,1
+Heather Hickman,Moore LLC,11297.57,1813.4141252006418,1,1
+Steven Stevenson,George Inc,7460.05,1384.0538033395178,0,1
+Hailey Sanchez,Evans-Wagner,14429.41,2618.7676950998184,1,1
+Randall Weber,"Torres, Villanueva and Velasquez",12983.26,1988.2480857580397,1,1
+Anna Bryant,Bennett Inc,8801.86,1986.875846501129,0,1
+Robert Russo,Hanna-Leonard,9703.93,1880.6065891472867,0,1
+Tara Burton,Reed-Fields,11177.08,2517.36036036036,1,1
+Yvette Perry,Moore and Sons,8560.76,2145.5538847117796,0,1
+Michael Williams,Petty and Sons,15571.26,2414.148837209302,1,0
+Connie Golden,Brown-Wagner,10268.87,2790.453804347826,1,0
+Seth Griffin,Williams PLC,12328.03,2680.0065217391307,1,0
+Rachel Cherry,"Bishop, Tran and Pope",9782.83,2470.411616161616,0,0
+Robert Sanders,"White, Jones and Nelson",9378.24,1902.2799188640975,0,0
+Chris Sutton,Collins Ltd,10314.67,1760.182593856655,1,0
+Kenneth Alexander,Torres Inc,8403.78,2034.813559322034,0,0
+Jason Taylor,"Moore, Nichols and Miller",5570.45,2497.959641255605,0,0
+Dennis Morgan,"Barry, Jordan and Hall",8042.76,1624.8,0,0
+Penny Perez,Davis-Travis,10309.15,1623.488188976378,1,0
+Erin Gilbert,"Ware, Williams and Hill",12357.31,2456.7216699801193,1,0
+Sean Macias,Jimenez Group,11306.1,1881.2146422628953,1,0
+Christina Lewis,"Thompson, Shelton and Pena",13630.93,3112.084474885845,1,0
+Lori Jackson,Webb PLC,12284.58,2155.1894736842105,1,0
+Mark Murray,Lawson Inc,8930.49,1564.0087565674255,0,0
+Dana Lewis,"Murphy, Park and Boyer",10578.14,5656.759358288769,1,0
+Dr. Michael Contreras,Holt-Rogers,10364.82,1747.8617200674537,1,0
+Rebecca Rasmussen,Rodriguez-Flynn,7750.54,1695.960612691466,0,0
+Melanie Turner,Gates Ltd,10963.5,1861.3752122241087,1,0
+Jeffery Ferguson,Watts Ltd,12547.91,1612.8419023136246,1,0
+Brenda Haley,Forbes LLC,14069.41,8684.82098765432,1,0
+William Taylor,Stewart Inc,9723.71,2240.486175115207,0,0
+William Lyons,"Brown, Conner and Torres",6298.75,1396.618625277162,0,0
+Bobby Christian,"Freeman, Lam and Jenkins",12107.03,2080.245704467354,1,0
+Victoria Medina,Walters-Sanders,11674.12,4053.513888888889,1,0
+William Haney,"Powell, Erickson and Rush",12502.81,2285.7056672760514,1,0
+Alan Gray,Mendoza Inc,9617.59,1751.8378870673953,0,0
+Jessica Johnson,Young and Sons,13472.79,2824.4842767295604,1,0
+Joshua Tran,Harris Group,9805.7,2017.633744855967,0,0
+Lisa Harmon,Le LLC,11743.24,2215.7056603773585,1,0
+Stephen Jenkins,Everett-Taylor,12788.37,2967.1392111368914,1,0
+Misty Tate,Soto PLC,5218.49,1373.286842105263,0,0
+Isaiah Noble,Taylor-Bradley,10526.18,1372.3833116036506,1,0
+Jeff Davis,"Klein, Dalton and Doyle",8583.5,1955.239179954442,0,0
+Stacey Harding,Robinson-Koch,11008.0,2490.4977375565613,1,0
+William Perkins,Mills-Howe,9625.89,1648.2688356164383,0,0
+James Contreras,Taylor-Robbins,11119.11,3167.8376068376074,1,0
+Brian Morse,Robinson Inc,9982.55,2101.5894736842106,0,0
+Jennifer Hernandez,"Howe, Carpenter and Washington",11159.46,2825.1797468354425,1,0
+Heather Figueroa,Martin and Sons,12668.26,2790.3656387665196,1,0
+Russell Marks,Mcknight and Sons,9087.9,3365.8888888888887,0,0
+Riley Gill,"Robertson, Young and Mcfarland",9091.21,1998.0681318681318,0,0
+Brian Love,Quinn and Sons,8755.02,1533.2784588441332,0,0
+Lauren Walker,Young-Newman,6362.93,935.725,0,0
+Melanie Bender,Richardson-Keller,13189.35,4058.2615384615387,1,0
+Samuel Castillo,Jimenez-Thompson,10584.71,1749.5388429752065,1,0
+Ashley Soto,Brown Inc,9853.64,1417.7899280575539,0,0
+Adriana James,"Doyle, Butler and Coleman",10448.09,2529.8038740920097,1,0
+Andrea Salas,Blackwell PLC,11473.38,3997.6933797909405,1,0
+Erik Johnson,Lewis Group,8986.28,2061.0733944954127,0,0
+Christopher Whitehead,Harvey-Mckay,13314.19,2442.970642201835,1,0
+Casey Mcdaniel,Bishop and Sons,9918.77,2467.3557213930353,0,0
+Jeremiah Lee,Snyder PLC,12783.21,2859.778523489933,1,0
+Jennifer Patterson,"Carlson, King and Murray",7026.18,1115.2666666666667,0,0
+Lawrence Morton,Clark LLC,9706.88,1504.9426356589145,0,0
+Jeffrey Hunt,Garcia Group,10236.95,1792.810858143608,1,0
+Gina Richardson,Murphy Inc,13157.08,2610.531746031746,1,0
+Richard Farmer,"Schroeder, Hines and Thompson",8588.46,1105.3359073359072,0,0
+Brian White,"Martinez, Ochoa and Jennings",7778.73,1860.94019138756,0,0
+Richard Meadows,"Thompson, Rojas and Moore",10268.0,1926.4540337711069,1,0
+Omar Moore,Ortiz-Nixon,9845.35,2042.603734439834,0,0
+Tasha Reed,Price Group,11912.13,2100.904761904762,1,0
+Albert Clayton,"Mann, Roberts and Hoffman",12115.91,2202.8927272727274,1,0
+John Mejia,Adams-Crawford,10801.37,1915.1365248226953,1,0
+Diane Terry,"Walton, Barnes and Simon",13173.82,2504.5285171102664,1,0
+Christina Maldonado,"Moreno, Green and Moreno",9940.76,1737.895104895105,0,0
+Kathryn Malone,Stewart-Nichols,12261.79,3296.180107526882,1,0
+Cynthia Burns,"Perez, Miller and Mcdowell",12987.28,2216.259385665529,1,0
+Christina Reed,Atkins Group,4523.91,1136.6608040201004,0,0
+Brittney Stokes,Hood-Webb,6172.23,1442.109813084112,0,0
+Mary Griffin,Mathews-Clark,6283.67,989.5543307086615,0,0
+Carla Wolfe,Ross Group,7232.06,1475.930612244898,0,0
+Emily Little,Moore PLC,6683.82,854.7084398976981,0,0
+Jason Santana,Gonzalez LLC,9408.96,2456.647519582245,0,0
+Willie Proctor,Schmidt Group,8291.93,1855.0178970917227,0,0
+Todd Harris,"Henry, Warren and Lyons",10017.82,1669.6366666666665,0,0
+Kimberly Nichols,King-Rodriguez,7320.49,4633.221518987341,0,0
+Derek Russell,Hartman-Smith,8817.29,2764.0407523510976,0,0
+Robert Huff,"Carlson, Guerra and Daniel",8948.86,1214.2279511533243,0,0
+Kelly Terry,"Ellis, Johnston and Sullivan",3689.95,736.5169660678642,0,0
+Francisco Martinez,"Washington, Watson and Jarvis",8185.22,1421.045138888889,0,0
+Jason Garcia,Reid and Sons,9347.89,2241.7002398081536,0,0
+Daniel Johnson,Turner and Sons,12888.85,2690.782881002088,1,0
+Gregory Blake,"Brooks, Sutton and Castro",5387.41,1291.9448441247002,0,0
+Richard Odonnell,"Lewis, West and Snyder",7605.49,1088.0529327610873,0,0
+Monica Espinoza,"Pratt, Carter and Lopez",8480.93,1855.7833698030634,0,0
+David Hansen,"Crawford, Scott and Smith",11274.46,2545.024830699774,1,0
+Elizabeth Chandler,Morris Inc,13116.73,3674.15406162465,1,0
+Michael White,Hawkins-Mckay,7896.65,1109.0800561797753,0,0
+William Pacheco,Wilkerson-Miller,12086.92,2189.6594202898555,1,0
+Dr. Brandon Adams,Friedman-Carroll,10500.77,1848.7271126760565,1,0
+William Burns,"Santos, Hughes and Miller",7673.0,1034.0970350404314,0,0
+Jack Ortega,Anderson-Evans,14242.7,2459.879101899827,1,0
+Jonathan Cooley,Larsen-Johnson,6590.63,1458.103982300885,0,0
+Erin Norris,Garcia LLC,15070.32,2180.943560057887,1,0
+Michael Grant,"Flores, Davis and Duncan",13717.41,2110.3707692307694,1,0
+Connor Knapp,"Smith, Simpson and Wolf",9219.95,1769.6641074856047,0,0
+Megan Jenkins,Bates-Ramos,10430.5,1604.6923076923076,1,0
+Sarah Hall,Sanchez-Brown,5200.06,821.4944707740917,0,0
+Tony Schneider,Harper-Noble,11197.42,3217.6494252873563,1,0
+Karen Peterson,"Moore, Donaldson and Stevens",13650.64,2752.1451612903224,1,0
+Tiffany Case,Clark Inc,7351.72,1397.6653992395438,0,0
+Mary Sanchez,"Smith, Wright and Price",10306.21,1620.4732704402513,1,0
+David Moran,"Harris, Mcdonald and Johnson",10147.22,1530.5007541478128,1,0
+David Lopez,Good Inc,10528.71,2105.7419999999997,1,0
+Cynthia Nguyen,Sullivan-Weaver,10054.6,2039.4726166328603,0,0
+Brittany Smith,Patrick-Walker,8595.24,1343.00625,0,0
+Laura Smith,"West, Gonzales and Shields",6681.61,1193.1446428571428,0,0
+Michael Dominguez,Guzman-Hunter,10203.18,1753.1237113402062,1,0
+Paul Wagner,"Santos, Jackson and Guerrero",10427.12,1570.3493975903616,1,0
+Calvin Coleman,Stark-Clarke,10388.38,2036.9372549019608,1,0
+Lisa Burton,Smith-Alexander,9353.38,2303.7881773399017,0,0
+John Gonzales,"Martin, White and Hernandez",11756.06,2409.02868852459,1,0
+Linda Hubbard,Vincent Group,12295.95,2160.9753954305797,1,0
+Rachel Hull,Taylor LLC,7819.46,1639.2997903563944,0,0
+Tracy Ray,Wise Inc,10674.92,3454.666666666667,1,0
+Sarah Bailey,Spencer and Sons,10989.43,1660.0347432024168,1,0
+Aaron King,Hernandez PLC,7504.79,1254.9816053511704,0,0
+Bradley Washington,Smith and Sons,9306.05,1739.448598130841,0,0
+Holly Caldwell,"Spencer, Young and Shaw",11523.63,3236.9747191011234,1,0
+Cheryl Bruce,"Oconnor, Hernandez and Bailey",9613.84,2194.9406392694063,0,0
+Megan Flynn,"Smith, Shelton and Williams",13298.38,4447.618729096989,1,0
+Amanda Williams,Jones-Fisher,8614.75,1712.6739562624255,0,0
+Amy Morris,"Patel, Smith and Campos",9951.97,2261.8113636363632,0,0
+Teresa Garcia,Ibarra and Sons,11343.33,3074.0731707317073,1,0
+Thomas Mcintosh,Garrett Ltd,10026.44,1463.7138686131389,0,0
+Justin Friedman,Garcia-Johnson,8473.65,1772.7301255230125,0,0
+Whitney Beasley,Knight Inc,12989.06,2597.812,1,0
+Beverly Perry,Mathis Ltd,12893.47,2265.98769771529,1,0
+David Sweeney,"Adams, Dominguez and Vasquez",7324.32,1094.8161434977578,0,0
+Amber Williams,"Lee, Daniels and Ryan",8530.23,2330.6639344262294,0,0
+Lisa Murray,"Herring, Lee and Taylor",10675.86,3205.963963963964,1,0
+Jose Hoffman,Rice PLC,10300.24,1599.4161490683227,1,0
+Regina Kirby,Schaefer-Berry,10921.54,2154.1499013806706,1,0
+Shawn Ramirez,"Gilbert, Bennett and Lindsey",10527.52,1250.2992874109264,1,0
+Ruben Thomas,Cohen-Rodriguez,8338.05,1269.1095890410957,0,0
+Austin Palmer,Lynch-Davies,9593.71,2410.479899497487,0,0
+Anthony Hall,Kelly Group,11537.69,1811.25431711146,1,0
+Richard Gardner,Alexander-Reed,12936.64,3468.268096514745,1,0
+Destiny Morales,"Martin, Flores and Graham",8815.24,1565.7619893428064,0,0
+Brittany Murphy,"Schmidt, Johnston and Kaufman",12300.94,1785.3323657474602,1,0
+Tony Soto,Nichols-Wade,11830.36,2682.6213151927436,1,0
+Sharon Torres,"Blanchard, Hawkins and Torres",14715.53,2568.155322862129,1,0
+Brenda Fuentes,"Boyd, Jennings and Gutierrez",9214.98,1430.8975155279502,0,0
+Rodney Evans,Simmons Inc,8092.13,1280.4003164556962,0,0
+Robin Woods,Bright PLC,12008.34,2430.8380566801616,1,0
+Jennifer Anderson,"Stewart, Sanchez and Valentine",11803.58,1693.4835007173601,1,0
+Tabitha Love,Stein PLC,13498.28,1911.9376770538245,1,0
+Diana Carroll,Rubio-Humphrey,9601.95,1627.449152542373,0,0
+Matthew Jacobs,"Nichols, Carter and Goodman",13184.51,2182.865894039735,1,0
+Rebecca Prince,Sandoval-Mcgrath,4690.57,867.0184842883548,0,0
+Eric Smith,Thomas-Curtis,11416.56,1883.920792079208,1,0
+Jeffrey Hernandez,Thompson-Elliott,9940.54,1513.019786910198,0,0
+William Newman,Williams-Charles,13680.25,2362.7374784110534,1,0
+Ashley Smith,"Jones, Reyes and Cross",5900.78,1061.2913669064749,0,0
+Sandra Mcintyre,Cowan Inc,10339.05,1502.768895348837,1,0
+Robert Joseph,Cortez Inc,11538.57,1455.0529634300126,1,0
+George Chavez,"Rodriguez, Moore and Cunningham",7178.92,1349.421052631579,0,0
+Joshua Walters,Bennett Ltd,8840.51,3274.262962962963,0,0
+John Howard,Cantu Inc,14154.26,2992.443974630021,1,0
+Deborah Howell,Ortiz Ltd,10583.76,1625.7695852534564,1,0
+Terry Diaz,"Charles, Cruz and Marshall",11401.63,1859.9722675367045,1,0
+Roberto Gonzales,Davis and Sons,7495.6,1140.8828006088281,0,0
+Jesse Mitchell,"Dunn, Hopkins and Adams",8878.96,1905.3562231759654,0,0
+Linda Allen,Butler-Alexander,11111.59,1851.9316666666666,1,0
+Heather Hernandez,"Carr, Esparza and Flores",8519.64,2135.2481203007515,0,0
+Ryan Chapman,Williams Ltd,12361.42,3340.924324324324,1,0
+Anthony Mooney,Knight-Price,9014.9,2025.820224719101,0,0
+Timothy Henry,"Norris, Chavez and Martinez",6081.5,1630.4289544235926,0,0
+Vanessa Hayes,Casey-Stevens,10944.65,4177.347328244275,1,0
+Timothy Jacobs,Lawson-Jones,11764.35,2123.528880866426,1,0
+Austin Melendez,"Carlson, Ramos and Johnson",12155.91,2957.642335766423,1,0
+Brittany Green,"Smith, Stein and Mueller",11971.75,2225.232342007435,1,0
+Michael Perry,Stone PLC,14080.95,3054.4360086767897,1,0
+Theresa Martinez,Howell-Valdez,6204.86,1020.5361842105262,0,0
+Jessica Gutierrez,Moreno-Sharp,4994.48,994.9163346613545,0,0
+James Franklin,"Wright, Myers and Garcia",11047.43,1847.396321070234,1,0
+Julie Francis,"Frank, Knox and Robinson",12925.64,3199.4158415841584,1,0
+Marissa Nguyen,Mueller LLC,8233.25,1892.7011494252874,0,0
+Marie Bauer,Bell-Kelly,9282.33,2053.6128318584074,0,0
+Thomas Brown,Brown-Estrada,13383.25,2539.516129032258,1,0
+Julie Moore,Huynh Inc,8911.91,1274.9513590844062,0,0
+Nicole Jacobson,"Hoffman, Leach and Smith",8783.13,1416.6338709677418,0,0
+John Davis,Gordon-Pruitt,12654.35,7623.1024096385545,1,0
+Crystal Mccullough,Hall-Branch,6773.23,1578.8414918414917,0,0
+Michael Patterson,"Anderson, Brown and Montes",9574.89,1304.4809264305177,0,0
+Brianna White,Alexander LLC,9722.92,2902.3641791044774,0,0
+Austin Hays,Austin Ltd,9516.87,1926.4919028340082,0,0
+Tammy Kelley,Smith and Sons,6638.87,1183.3992869875221,0,0
+Monique Delgado,Silva-Guerra,10960.52,1839.013422818792,1,0
+Timothy Mcdonald,Smith-Hawkins,11093.87,2532.8470319634707,1,0
+Donald Barrett,Zhang-Brown,10323.07,1468.4310099573256,1,0
+Darin Alexander,Anderson Group,15858.91,3516.388026607539,1,0
+Joseph Taylor,Robertson-Nelson,11309.18,2303.295315682281,1,0
+Catherine Martin,Lee Inc,12142.99,2423.750499001996,1,0
+Amber Carr,"Davis, Mccormick and Carson",10965.95,2668.1143552311437,1,0
+Brenda Walls,"Jones, Black and Schneider",10877.81,1302.7317365269462,1,0
+Carol Young,Dunn LLC,7491.55,1323.595406360424,0,0
+James Shah,"Wilson, Collins and Lee",9324.49,1899.0814663951119,0,0
+Julie Mitchell,Jenkins-Johnson,9034.21,1311.2060957910014,0,0
+Martha Green,"Anderson, Webb and Gordon",11856.28,1915.3925686591276,1,0
+John Long,"Hernandez, Peck and Martin",9191.02,1560.4448217317488,0,0
+Ricky Stewart,"Sutton, Black and Tate",10617.16,1696.0319488817893,1,0
+Cassandra Proctor,"Smith, Moran and Gonzales",11321.2,2315.1738241308794,1,0
+Kenneth James,Wright Group,15516.52,4395.614730878187,1,0
+Shawn Hughes,Powell-Medina,5647.92,1111.7952755905512,0,0
+Kim Adams,"Wiley, Macdonald and Lewis",8677.28,1187.042407660739,0,0
+Katie Wagner,"Galloway, Thornton and Diaz",15423.03,6399.597510373444,1,0
+Joshua Cole,Miller LLC,8097.01,1874.3078703703702,0,0
+Tony Mathews,"Navarro, Williams and Escobar",9148.74,1433.9717868338557,0,0
+Andrew Kent,"Briggs, Cross and Norris",12374.97,2655.57296137339,1,0
+Nancy Riley,"Thompson, Mendez and Morales",8646.72,1365.990521327014,0,0
+Dr. Tina Le,Steele LLC,10338.09,2039.0710059171597,1,0
+Jonathan Brown,Munoz-Pearson,13019.89,1957.8781954887215,1,0
+Amy Baldwin,Morgan-Garcia,13743.42,3505.9744897959185,1,0
+Gary Bryant,Newman-Phillips,8646.2,2940.884353741497,0,0
+Jeffrey Thompson,"Peters, Rodriguez and Smith",6523.74,2407.2841328413283,0,0
+Johnny Watts,"Jacobs, Martinez and Bond",8626.48,1701.4753451676527,0,0
+Stephanie Juarez,"Gonzalez, Willis and Moody",5191.08,825.2909379968204,0,0
+James Velazquez,"Williams, Wilcox and Mitchell",7097.52,1516.5641025641028,0,0
+Erin Hall,Lawson-Carter,13277.82,2743.3512396694214,1,0
+Justin Campos,Hall-Butler,3263.0,1177.9783393501805,0,0
+Jessica Flores,Wright Ltd,14669.61,2335.9251592356686,1,0
+Richard Bell,Anderson Group,13359.2,2936.087912087912,1,0
+Betty Bowers,Davis Ltd,12078.39,1993.1336633663366,1,0
+Rebekah Burns,"Bruce, Craig and Fletcher",8513.75,1033.2220873786407,0,0
+James Rivas,"Allen, Hernandez and Bryant",9557.2,2138.0760626398214,0,0
+Robert Terry,Cole-Hartman,6517.22,1432.356043956044,0,0
+Christian Mann,Gallagher-Foster,4762.81,930.2363281250001,0,0
+Christopher Yates,"Hernandez, Middleton and Brewer",6452.83,1463.2267573696145,0,0
+Cynthia Daniels,Jackson-Terry,8688.21,2426.874301675977,0,0
+Kellie Ryan,"Reeves, Flores and Bauer",12254.75,2303.5244360902257,1,0
+David Payne,Aguirre LLC,5914.3,2571.434782608696,0,0
+Henry Cook,"Newton, Shepard and Berg",11486.53,2088.46,1,0
+Jamie Moore,Herrera-Dodson,6114.85,1301.031914893617,0,0
+Kimberly Lewis,Fischer-Garrison,11828.78,1988.0302521008405,1,0
+Darren Chavez,"Hatfield, Lane and Solomon",10166.67,2186.38064516129,1,0
+Andrea George,"Johnson, Fields and Anderson",12691.45,2852.0112359550562,1,0
+Luis Evans,"Coffey, Lopez and Taylor",9903.78,1865.1186440677968,0,0
+Jonathan Collier,"Turner, Hodges and Turner",10363.63,1774.5941780821918,1,0
+James Adkins,"Taylor, Reynolds and Hoffman",8475.8,2515.074183976261,0,0
+Tamara Keith,Mueller Ltd,13091.92,2762.008438818565,1,0
+Teresa Thompson,"Snow, Martin and Fowler",13036.52,3403.7911227154045,1,0
+Andrea Ortiz,"Barron, Tapia and Black",9521.35,1641.6120689655174,0,0
+Stefanie Miranda,Morrison-Pennington,5039.46,1235.1617647058824,0,0
+Becky Cardenas,Lewis LLC,13762.79,1830.1582446808513,1,0
+Maria Stanley,"Conner, Munoz and Wilson",8941.92,1646.7624309392265,0,0
+Judy Montes,Fischer PLC,12479.72,2672.3169164882224,1,0
+Nicole Williams,"Bautista, Strong and Campbell",9139.73,1774.7048543689318,0,0
+Dalton Sexton,"Hall, Taylor and Charles",10406.58,1437.3729281767955,1,0
+Michael Payne,Campbell-Davenport,11768.65,2124.3050541516245,1,0
+Keith Bowman,Garrett-Turner,14664.0,2242.201834862385,1,0
+Jason Phillips,Davis-Bass,8418.81,1170.905424200278,0,0
+Christopher Daniels,Schultz-Newman,6461.86,1401.7049891540128,0,0
+Lindsey Moreno,Davies-Braun,14317.2,2846.361829025845,1,0
+James Evans,Hughes Ltd,4492.44,698.6687402799378,0,0
+Kristine Moreno,Garcia Ltd,13240.01,2890.8318777292575,1,0
+Stefanie Whitaker,King-Frye,7814.68,1304.6210350584306,0,0
+Monica Todd,Peterson PLC,11255.38,1792.2579617834392,1,0
+Matthew Beck,Taylor-Cain,13165.68,2398.120218579235,1,0
+Donna Good,"Alexander, Goodwin and Johnson",12713.9,1389.4972677595626,1,0
+Sarah Flores,"Cervantes, Rice and Strickland",11527.08,2287.1190476190477,1,0
+Joshua Kirby,Moore-Johnson,8375.73,1894.9615384615383,0,0
+Keith Robertson,Spencer Group,11968.78,2356.0590551181103,1,0
+Dustin Dodson,"Serrano, Moss and Bass",7761.2,1105.5840455840457,0,0
+Frances Jenkins,Boyd-King,6367.22,2241.978873239437,0,0
+Deborah Meyer,Smith Group,7599.36,1185.547581903276,0,0
+Latasha Schwartz,Chambers-Wyatt,7642.2,1516.3095238095239,0,0
+Ashley Jacobs,Williamson-Walker,11621.67,1902.0736497545008,1,0
+Michael Brown,"Smith, Diaz and Warren",9365.92,2143.2311212814643,0,0
+Darlene Cain,Velasquez PLC,12711.15,2214.48606271777,1,0
+Abigail Gonzalez,Nelson PLC,8243.28,2328.6101694915255,0,0
+Christina Martin,"Carroll, Green and Jones",10269.97,2117.519587628866,1,0
+Robert Adams,Powers Ltd,13366.66,2369.9751773049647,1,0
+Megan Avila,"Roberts, Edwards and Young",12401.58,2156.7965217391306,1,0
+Ann White,Hancock LLC,8950.33,1324.0133136094676,0,0
+Dr. Lauren Brown,Morales PLC,10806.13,2701.5325,1,0
+Shane Jones,Wise Inc,7713.12,1425.7153419593344,0,0
+Amanda Moore,"Green, Jackson and Green",12455.75,1875.8659638554218,1,0
+Daniel Thompson,Maldonado-Goodwin,7492.9,1116.6766020864382,0,0
+Andrew Moreno,Williams Group,12068.39,3361.6685236768803,1,0
+Catherine Lucas,Andrade-Cook,7837.67,1384.7473498233214,0,0
+Natalie Williams,Nguyen Ltd,9721.59,2834.282798833819,0,0
+Mark Gordon,Cole-Johnson,10028.23,1816.7083333333335,0,0
+Mrs. Ashley Guerra,Garza PLC,10466.56,1960.0299625468165,1,0
+Emily Roberson,Clements-Summers,12879.7,2740.3617021276596,1,0
+Matthew Lane,"Carter, Brown and Richards",13078.28,3221.251231527094,1,0
+Darren Brown,Hall PLC,11584.59,2393.5103305785124,1,0
+Alyssa Harper DDS,Garza-Alexander,9874.69,4097.381742738589,0,0
+Jennifer Wood,"Gray, Campbell and Chandler",11585.16,2513.04989154013,1,0
+Taylor Grant,Barnett-Herrera,10643.67,1921.2400722021662,1,0
+Ryan Brown,"Gutierrez, Garcia and Miller",12397.49,2514.7038539553755,1,0
+Peggy Allison,Nelson-Murray,10780.71,2022.6472795497184,1,0
+Douglas Acosta,"Clayton, Ferrell and Gaines",8801.13,1170.3630319148936,0,0
+Victoria Hughes,"Douglas, Briggs and Sawyer",7325.93,1220.9883333333335,0,0
+Michael Knox,Scott and Sons,7342.14,1332.5117967332123,0,0
+Laura Wright,"Cunningham, Jackson and Schultz",12154.25,2360.04854368932,1,0
+Alexandra Phillips,"Smith, Harris and Black",9472.72,9472.72,0,0
+Lori Medina,"Garcia, Hansen and Austin",3676.68,1044.5113636363635,0,0
+Kristin Davis,"Gonzalez, Castro and Martinez",6857.29,1462.1087420042643,0,0
+John Richardson,Martinez Inc,10133.36,2202.9043478260874,1,0
+Daniel Brown,Mosley Ltd,4992.6,1296.7792207792209,0,0
+Eugene Rowe,Powell-Parker,12941.12,2348.660617059891,1,0
+Cody Middleton,Lawrence and Sons,11040.16,2442.5132743362833,1,0
+Kevin Chapman,Ortega Group,8058.73,1171.327034883721,0,0
+Margaret Moore,Wright PLC,10638.65,1920.3339350180504,1,0
+Edwin Young,"Graham, Jones and Gonzalez",10226.43,1698.7425249169437,1,0
+Teresa Bean,Garza LLC,12020.62,2725.764172335601,1,0
+Justin Moore,"Callahan, Miller and Wallace",12780.22,2108.947194719472,1,0
+Sarah Morgan,Braun-Cook,6662.59,1264.248576850095,0,0
+Amanda Hernandez,"Barry, Brown and Smith",10298.29,2031.2209072978305,1,0
+Tammy Williams,Lawrence-Johnson,9065.28,2272.0,0,0
+Lawrence Gordon,"Austin, Roberts and Cox",8817.22,1350.263399693721,0,0
+Jodi Thompson,Soto PLC,11391.46,1500.851119894598,1,0
+Michelle Roberts,Marshall-Ho,12531.39,3156.521410579345,1,0
+Colton Foster,"Jennings, Stout and Spencer",9200.69,3538.726923076923,0,0
+John Gardner,"Sherman, Lopez and Moran",13368.21,3268.5110024449878,1,0
+Holly Flores,Reyes-Crawford,15878.11,7745.4195121951225,1,0
+William Branch,Mullen and Sons,7720.61,1553.4426559356136,0,0
+Patricia Mckinney,"Lewis, Green and Garcia",9270.9,1497.7221324717284,0,0
+Brandon Compton,Sanchez-Cardenas,8274.32,1451.635087719298,0,0
+Monica Hernandez,Finley-Moore,9347.47,1103.5974025974024,0,0
+Kathryn Petersen,Nguyen-Wright,12453.72,2578.409937888199,1,0
+Shelia Phillips,Norman-Holloway,8644.07,1929.4799107142856,0,0
+Sally Smith,Webb PLC,11575.84,2100.8784029038115,1,0
+Joshua Huff,"Rivera, Perkins and Brown",8268.74,1587.0902111324376,0,0
+Daniel Washington,Reeves-Scott,12147.83,2913.148681055156,1,0
+Joseph Anderson,Ingram LLC,8093.03,1899.7723004694835,0,0
+Kylie Reynolds,Cruz and Sons,9090.43,1583.698606271777,0,0
+Chelsea Marsh,Wright-Olson,9552.57,2507.236220472441,0,0
+Carlos Miller,Weaver Inc,9004.44,2375.8416886543537,0,0
+Lindsey Adams,Morris-Williams,14361.38,3177.2964601769913,1,0
+Jerry Nguyen,Glenn-Nguyen,8972.54,1715.5908221797324,0,0
+Mark Ingram,Smith-Lewis,11611.28,2001.944827586207,1,0
+Casey Hess,David-Woods,9399.92,1887.5341365461845,0,0
+Gary Odom,Moran Inc,7982.38,1860.6946386946388,0,0
+John Snyder,Hardin Group,6930.95,1335.4431599229285,0,0
+Karen Wade,Mitchell-Clark,11667.01,3070.2657894736844,1,0
+Kathleen Salazar,Morales-Miles,5387.75,788.8360175695461,0,0
+Mary Frank,"Ellison, Pace and Vaughan",10709.39,2051.6072796934864,1,0
+Lisa Reid,Acosta PLC,11623.42,2780.722488038278,1,0
+Nathan Hammond,"Smith, Burke and Gonzales",9683.85,1644.1171477079797,0,0
+Theresa Terry,"Campbell, Moore and Garrett",8819.13,2013.4999999999998,0,0
+John Jones,Day LLC,7736.13,1726.814732142857,0,0
+Teresa Smith,Villarreal-Ellis,7158.66,1145.3856,0,0
+Heather Thompson,"Jacobs, Arnold and Schwartz",9248.87,2028.260964912281,0,0
+Melanie Cain,Sims and Sons,11916.26,2642.186252771619,1,0
+Kenneth Graham,King-Atkinson,9641.61,3120.2621359223303,0,0
+Abigail Jennings,"Simpson, Byrd and Miller",12309.23,2585.97268907563,1,0
+Andrea Ford,Patton Group,11362.95,2600.217391304348,1,0
+Johnathan Gonzalez,Dixon PLC,10074.4,1948.6266924564798,1,0
+Katie Khan,"Gutierrez, Jones and Winters",10762.29,2143.882470119522,1,0
+Michelle Johnson,"Anderson, Miller and Wilson",8874.83,1596.1924460431655,0,0
+Hannah Best,Cantrell-Paul,5830.99,841.4126984126984,0,0
+David Morrison,"Carpenter, Johnson and Krueger",8297.87,1530.9723247232473,0,0
+Cindy Olson,Mann Ltd,5738.82,749.1932114882507,0,0
+John Jackson,"Clark, Reid and Gardner",11655.82,1471.6944444444443,1,0
+Christine Livingston,"Sellers, Hendrix and Gonzales",7362.18,1120.5753424657535,0,0
+Mrs. Brittany Lopez,Brown-Weaver,10938.11,3407.5109034267916,1,0
+Paula Willis,Flores-Ochoa,8514.8,2123.3915211970075,0,0
+Ryan Martin,Jones Inc,8772.26,1517.6920415224913,0,0
+Roy Case,"Jennings, Gates and Villarreal",7656.02,1362.2811387900356,0,0
+Henry Krueger,Berg PLC,10375.39,1872.8140794223825,1,0
+Jaime Padilla,Richardson LLC,7684.02,1231.4134615384617,0,0
+Barry Gallagher,Butler PLC,6805.48,1124.8727272727272,0,0
+Andrew Young,Morris LLC,6744.87,1312.2315175097276,0,0
+Amy Henderson,Knox-Davis,10058.87,1538.053516819572,0,0
+Theresa Ford,Thornton Inc,9133.36,2169.4441805225656,0,0
+Donald Flores,Harris-Pratt,11580.56,3376.2565597667635,1,0
+Sarah Schmidt,"Thomas, Powers and Price",10631.84,3063.93083573487,1,0
+Melissa Hall,"Bates, Montgomery and Rodriguez",10716.75,2093.115234375,1,0
+Annette Taylor,Zimmerman Group,10919.81,2358.490280777538,1,0
+Robert Allen,Williams Ltd,10241.32,1412.5958620689655,1,0
+Jessica Howard,Mullins Ltd,9171.56,1827.003984063745,0,0
+Michael Lam,Olson-Davis,7675.52,1780.8631090487243,0,0
+Nancy Thompson,Garcia-Mckinney,13308.01,2624.854043392505,1,0
+Steve Lewis,Clarke-Gonzalez,7961.21,2735.8109965635736,0,0
+Amanda Brown,Hoffman Ltd,12403.6,2485.691382765531,1,0
+Danielle Morris,"Cooper, Cohen and Knight",10814.59,2202.5641547861505,1,0
+Jessica Hernandez,Hunt-Whitaker,8829.83,1953.5022123893807,0,0
+Nicole Richards,Fisher-Hamilton,7170.66,1582.9271523178807,0,0
+Lauren Johnson,"Davenport, Miller and Murphy",10332.16,2112.916155419223,1,0
+Wendy Moore,Walker-Harris,14722.35,2109.2191977077364,1,0
+Destiny Steele,Hall LLC,13532.85,2403.703374777975,1,0
+Dakota Porter,Nguyen PLC,7683.97,1245.3760129659645,0,0
+Sara Campbell,Conner LLC,6398.91,1279.782,0,0
+Manuel Hill,"Hill, Abbott and Wu",14595.51,3810.8381201044385,1,0
+Douglas Lee,"Jensen, Morton and Edwards",6783.99,1743.956298200514,0,0
+Charles Doyle,Smith-Carroll,8190.27,1304.1831210191083,0,0
+Rebecca Hamilton,Lee-Roman,9317.12,1344.4617604617606,0,0
+Dominique Kemp,Richardson Inc,10370.72,2384.073563218391,1,0
+Thomas Parker,Cook LLC,12277.9,2407.4313725490197,1,0
+Aaron West,"Cruz, Russell and Boyd",10056.55,2019.387550200803,0,0
+Samantha Clark,Grimes Inc,12398.62,2214.039285714286,1,0
+Patrick Campos,"Fernandez, Rodgers and Miller",10290.14,2236.986956521739,1,0
+Kevin Hicks DDS,"Cooper, Mcguire and Nguyen",9957.26,2091.861344537815,0,0
+Joseph Hall,Anderson PLC,13480.91,3056.8956916099773,1,0
+Samantha Flores,Williams PLC,11670.73,1809.4155038759689,1,0
+John Castillo,"Richmond, Daniels and Lee",7073.61,1234.4869109947642,0,0
+Christy Hamilton,"Richard, Flores and Walsh",9852.25,2165.3296703296705,0,0
+Jay Mosley,"Martinez, Gonzales and Williams",6402.3,1495.8644859813085,0,0
+Sonya Lewis,"Bowman, White and Shepherd",9282.99,2148.8402777777774,0,0
+Pamela Bell,Jacobson PLC,8884.39,1442.2711038961038,0,0
+Evan Davis,Willis-Bradshaw,13296.89,2764.4261954261956,1,0
+Jonathan Jones,French and Sons,7361.92,1481.2716297786721,0,0
+Richard Rojas,Dominguez-Fischer,8092.55,1778.5824175824177,0,0
+Jerome Pitts,Brock-Lee,9528.99,1596.1457286432162,0,0
+Yolanda Jackson,Smith Group,8122.34,2314.05698005698,0,0
+Jessica Wells,Sullivan-Ramsey,14738.09,2267.3984615384616,1,0
+Mark Choi,Estrada-Golden,11687.29,2574.2929515418505,1,0
+Megan Wilson,Montgomery-Edwards,7948.18,2048.5,0,0
+Kathleen Reid,Williams PLC,7915.44,1282.8914100486222,0,0
+Walter Bates,Jones LLC,10180.59,1566.2446153846154,1,0
+Rita Young,"Butler, Riggs and Brown",8748.36,1384.23417721519,0,0
+David Sanders,Wilson PLC,8021.05,2538.3069620253164,0,0
+Thomas Richardson,Schmidt-Schroeder,10445.76,1488.0000000000002,1,0
+Victoria Shaffer,Green LLC,9919.38,2239.13769751693,0,0
+Dwayne Ryan,Williams and Sons,10741.9,1960.2007299270072,1,0
+David Moore,"Harris, Carter and Brown",7380.48,1144.260465116279,0,0
+Matthew Huffman,"Johnson, Brown and Frazier",9649.26,2559.4854111405834,0,0
+Mary Kent,Houston-Cuevas,9349.99,2134.700913242009,0,0
+Molly Young,"Silva, Wolfe and Ross",12849.1,2585.3319919517103,1,0
+Eric Castro,Campbell-Willis,10770.82,2158.4809619238476,1,0
+Tammy Johnson,"Carr, Mills and Wilson",8828.59,1304.075332348597,0,0
+Mallory Powell,Carter-Novak,9921.89,2660.024128686327,0,0
+Michael Nichols,Rogers-Davis,6977.56,1005.4121037463977,0,0
+Jason Stevenson,"Cruz, Moore and Olsen",8580.85,1554.501811594203,0,0
+Andrea Warner,Bailey LLC,10469.5,1600.8409785932722,1,0
+Susan Casey,Jenkins and Sons,8907.17,1171.996052631579,0,0
+Billy Garner,Brooks Inc,10050.61,2014.1503006012024,0,0
+Matthew Dixon,Mata LLC,10522.6,1927.2161172161173,1,0
+Jessica Sharp,Pittman Inc,9265.59,1605.8214904679378,0,0
+Elizabeth Drake,Francis-Powers,10930.16,1648.5912518853695,1,0
+Tina Schmidt,Hall Ltd,10668.91,1479.7378640776699,1,0
+Elizabeth Kennedy,"Davis, Curry and Wallace",11335.97,1657.3055555555554,1,0
+Brandy Martinez,Smith Ltd,12247.91,2411.005905511811,1,0
+Trevor Henderson,Johnson-Rodriguez,9303.43,1691.5327272727272,0,0
+Brandi Bryan,"Graham, Wilson and Rios",9826.29,1993.162271805274,0,0
+Curtis Robinson,Pearson-Gonzales,10565.59,2219.6617647058824,1,0
+Daniel Barton,Davidson Group,9855.18,1420.0547550432277,0,0
+Carolyn Cabrera,Friedman-Smith,7810.06,1303.8497495826377,0,0
+Mary Marshall,Chavez-Patterson,11144.51,2622.2376470588238,1,0
+Thomas Campbell,Williams LLC,8931.09,1182.9258278145696,0,0
+Christopher Clark,Thompson-Mcdonald,8929.88,1586.1243339253995,0,0
+Rose White,Vang-Stewart,9435.2,1514.478330658106,0,0
+Derek Martinez,Kramer PLC,11553.65,2608.0474040632057,1,0
+Wendy Key,"Taylor, Johnson and George",9621.04,1257.6522875816995,0,0
+Lisa Fisher,Davis Inc,11401.42,3140.887052341598,1,0
+Kyle Hinton,"Woods, Herrera and Fritz",10491.4,2480.236406619385,1,0
+Travis Howell,Schroeder-Phillips,10585.86,1910.8050541516247,1,0
+Vanessa Donaldson,Davis Group,10697.72,1281.1640718562874,1,0
+Kathy Robertson,Graham LLC,11430.75,1908.30550918197,1,0
+Katie Nichols,Murray Inc,8465.53,1699.9056224899598,0,0
+Shannon Miller,Nelson LLC,7759.15,1280.3877887788778,0,0
+Stacy Marshall,Daniels LLC,13081.64,2807.2188841201714,1,0
+Heather Little,Vaughan Group,4711.89,948.0663983903422,0,0
+Jose Rowland,"Ross, Martinez and Dawson",12252.57,2388.4152046783624,1,0
+Brittany Martinez,"Ryan, Mcdonald and Garcia",13029.61,2697.64182194617,1,0
+Charles Ellison,Mills Group,10746.69,1246.715777262181,1,0
+Dr. Kathleen Wiley,Clark Group,8665.79,1702.5127701375247,0,0
+Justin Roman PhD,"Horton, Byrd and Hernandez",5447.16,1318.9249394673122,0,0
+Daniel Todd,Vega-Moss,9772.95,2565.0787401574803,0,0
+Eugene Robertson,Miller-Wagner,7464.08,1995.7433155080212,0,0
+Frank Chase,"Harvey, Thompson and Moss",6168.66,1309.6942675159235,0,0
+Nancy Martin,Diaz-Osborne,12567.53,3740.3363095238096,1,0
+Duane Mcdonald,Armstrong-Hicks,8280.03,1308.0616113744077,0,0
+Heather Daniel,"Martin, Dickerson and Roberson",11274.98,2736.645631067961,1,0
+Michelle Berry,Clark and Sons,9635.87,3965.3786008230454,0,0
+Claire Rivera,"Wade, Rowland and Jenkins",13743.12,2845.3664596273293,1,0
+Benjamin Huff,"Hurley, Moody and Gomez",8871.53,2359.4494680851067,0,0
+Bradley Chambers,Wilson LLC,8818.03,3051.221453287197,0,0
+Terry Kelley,Long-Williams,9788.78,1868.087786259542,0,0
+Kenneth Fuller,"Campbell, Williams and Mccarty",6131.92,1470.484412470024,0,0
+Stephen Reed,Todd LLC,12043.27,2389.5376984126983,1,0
+Angela Holloway,Ray-Rodriguez,12919.92,3054.354609929078,1,0
+David Carter,White Group,10367.14,1751.206081081081,1,0
+Nancy Bartlett,Porter-Dunn,9063.16,1904.0252100840337,0,0
+Jason Hebert,Hawkins-Escobar,10606.97,2580.7712895377126,1,0
+Gerald Mullins,Hamilton PLC,8558.52,1596.7388059701493,0,0
+James Smith,"Cooper, Martin and Reid",11375.25,2234.8231827111986,1,0
+Samantha Munoz,Garza Inc,8514.24,1846.9067245119304,0,0
+Megan Smith,Stanley and Sons,12019.93,2468.158110882957,1,0
+Gregory Chandler,Gomez-Petersen,9419.66,1797.6450381679388,0,0
+Crystal Smith,"Chan, Patterson and Smith",10309.71,3483.010135135135,1,0
+Juan Simmons PhD,Martinez PLC,10313.06,1895.783088235294,1,0
+Monica Downs,Green PLC,13460.92,3667.825613079019,1,0
+Paul Wilson,"Williams, Mcintyre and Burns",10216.59,3688.2996389891696,1,0
+Sandra Hogan,Yu-Murillo,12766.24,3431.784946236559,1,0
+Anna Wood,Miranda-Sloan,11360.99,2524.6644444444446,1,0
+Patrick Edwards,Pierce and Sons,9166.22,2611.4586894586896,0,0
+Matthew Clayton,Morgan and Sons,8996.04,1453.318255250404,0,0
+Mark Marquez,Martin-Cobb,9743.57,1654.2563667232598,0,0
+Alexis Allen,Jones and Sons,7686.13,1071.9846582984658,0,0
+Melissa Coleman,"Gonzalez, Abbott and Lane",13255.05,2710.6441717791413,1,0
+Terry Curtis MD,Blackburn-Bush,8403.02,2327.706371191136,0,0
+Jessica Campbell,Bates and Sons,7277.27,1216.9347826086957,0,0
+Brandon Wilson,"Parker, Hoffman and Pugh",8575.71,2013.0774647887322,0,0
+Meghan Jackson,Phillips-Peters,9844.79,2757.6442577030816,0,0
+Jeffrey Simpson,"Thompson, Vaughan and House",7529.23,1284.8515358361774,0,0
+Cheryl Hernandez,Beltran Group,4111.4,1046.1577608142493,0,0
+Amy Riddle,Parker PLC,8389.84,1231.9882525697506,0,0
+Linda Moore,Wilson PLC,7864.63,1724.699561403509,0,0
+Carol Bush,Miller-Morgan,8677.62,1668.773076923077,0,0
+Gail Lopez,"Chapman, Howard and Campos",9672.03,1761.7540983606557,0,0
+Joseph Bauer,Patterson LLC,11370.28,2584.1545454545453,1,0
+Kayla Foley,"Campbell, Velasquez and Porter",13915.9,3018.633405639913,1,0
+Teresa Reyes,"Mendez, Harris and Gordon",10999.05,2310.7247899159665,1,0
+Shannon Potter,"Riddle, Baldwin and Brown",7636.98,1373.5575539568345,0,0
+Barbara Singleton,Kennedy and Sons,9461.83,1930.985714285714,0,0
+Kayla Reeves,Stewart-Lopez,100.0,18.975332068311197,0,0
+Tami Smith,Neal and Sons,9655.25,2174.6058558558557,0,0
+Brandon Hunter,Ramos PLC,15188.65,2461.6936790923824,1,0
+Lisa Rodriguez,"Rocha, Wagner and Chandler",14124.0,4676.82119205298,1,0
+Eric Martin,Warner-Welch,14155.97,2025.1745350500714,1,0
+Sharon Hull,Bradley-White,11294.26,2281.668686868687,1,0
+Allison Clark DDS,Robinson-Perez,14241.75,3818.1635388739946,1,0
+Nicholas Williams,Haley Inc,11334.3,3266.3688760806913,1,0
+Wanda Hess,Mccarty-Stevens,7818.13,1279.5630114566284,0,0
+Fernando Ramsey,Anderson-Palmer,11520.18,2272.224852071006,1,0
+Sylvia Crawford,Nguyen-Grant,7996.78,1467.2990825688073,0,0
+Trevor Burns,King LLC,8628.8,1628.0754716981132,0,0
+Kristen Terry,Rodriguez Group,10292.19,2062.563126252505,1,0
+Mr. Joseph Garcia,"Zuniga, Clark and Shaffer",11540.86,3846.9533333333334,1,0
+Lauren Nelson,Hall Inc,7490.92,1577.0357894736842,0,0
+Frank Coleman,Pollard-Lambert,4316.73,901.1962421711899,0,0
+Faith Sanchez,Frazier and Sons,11738.88,1614.7015130674004,1,0
+Catherine Johnston,"Thomas, Marks and Hurst",15509.97,3335.4774193548383,1,0
+Anthony Green,"Miller, Gardner and Harris",12010.74,2359.6738703339884,1,0
+Justin Brady,Hunter LLC,5907.07,1002.8981324278438,0,0
+Hector Anderson,Rodriguez Inc,10510.95,3662.3519163763067,1,0
+Jessica Hudson,"Smith, Marshall and Conway",8914.46,1373.568567026194,0,0
+Brittney Nichols,"Johnson, Mills and Murphy",5353.97,856.6352,0,0
+Mary Davis,"Jordan, Guerrero and Hoffman",12495.15,2571.0185185185182,1,0
+Paula Rivera,"Rodriguez, Mcguire and Johnson",13118.56,2682.7321063394684,1,0
+Lisa Munoz,Anderson Group,5846.65,879.1954887218044,0,0
+Kimberly Carrillo,Rodriguez PLC,7239.49,1445.007984031936,0,0
+Charles Thompson,Sawyer and Sons,14003.88,3955.8983050847455,1,0
+Jasmin Sullivan,Bailey-Rose,9891.3,1720.2260869565216,0,0
+Christopher Martin,"Wise, Nichols and Allen",9655.42,1755.530909090909,0,0
+Richard Gonzalez,Lee and Sons,7904.67,1416.6075268817203,0,0
+Christopher Price,Porter-Johnson,10598.35,1577.1354166666667,1,0
+Jeremy Garcia,King LLC,10182.6,2700.954907161804,1,0
+Kevin Hebert,Castro-Kline,11316.69,1816.4831460674156,1,0
+Jessica Morris,Hernandez Ltd,6065.64,1248.0740740740741,0,0
+Wendy Wells,"Sanchez, Ferguson and Ramos",8907.76,1274.3576537911301,0,0
+Amanda Barnett,Lee Ltd,9773.22,2578.6860158311342,0,0
+Willie George II,"Murphy, Davis and Zimmerman",9036.27,1265.5840336134454,0,0
+Troy Burke,Austin LLC,8193.77,1597.2261208577,0,0
+Kyle Mcguire,"Smith, Salazar and Ward",10183.98,1981.31906614786,1,0
+Adam Harris,"Smith, Oconnor and Brown",9815.03,2003.0673469387755,0,0
+Roy Marshall,"Harrison, Cox and Russell",6098.15,1630.5213903743313,0,0
+Lisa Lee,Clark-Dawson,13100.75,1681.739409499358,1,0
+Marc Price,Hayes-Hill,10638.66,2445.6689655172418,1,0
+James Griffin,Walker Ltd,9519.64,1696.9055258467022,0,0
+Leslie Lopez,Copeland Inc,10358.08,1914.6173752310535,1,0
+Richard Jackson,Riley Group,7638.13,1555.6272912423624,0,0
+Kevin Gordon MD,"Dougherty, Guzman and Martin",10807.46,1603.480712166172,1,0
+Dean Spears,Watkins-Gill,11945.5,2224.487895716946,1,0
+Kara Barnett,Roberson Group,13597.5,2108.139534883721,1,0
+Kelly White,Allen LLC,7364.12,2017.5671232876712,0,0
+Laura Turner,"Johnson, Myers and Martinez",8934.99,1438.806763285024,0,0
+Hannah Mack,"Phillips, Shepherd and Davis",13672.54,2259.923966942149,1,0
+Christina Farmer,Gutierrez-Doyle,9446.84,2058.1350762527236,0,0
+Patricia Deleon,Cannon-Blevins,11082.13,2289.6962809917354,1,0
+Peggy Rodriguez,Brown LLC,10005.91,1839.3216911764705,0,0
+Steven Price,Tran-Morris,11227.39,1966.2679509632223,1,0
+Linda Mason,"Ballard, Underwood and Brown",13574.25,2610.4326923076924,1,0
+Edward Rhodes,Walker and Sons,7876.84,1228.836193447738,0,0
+Martin Williams MD,Valdez Group,10413.93,2777.0480000000002,1,0
+Molly Perez,Allen PLC,11079.61,2689.2257281553398,1,0
+David Hernandez,Lane and Sons,12192.94,1887.452012383901,1,0
+Brendan Garcia,"Arnold, Skinner and Strickland",9101.71,2214.5279805352793,0,0
+Curtis Phillips,Sweeney-Hall,12978.81,1634.6108312342567,1,0
+Frank Mann MD,"Carter, Johnson and Franklin",8007.18,1469.2073394495412,0,0
+Wayne Clark,Brown-Coleman,6471.68,1312.713995943205,0,0
+Carol Johnston,Lewis-Wilson,14160.05,3071.5943600867677,1,0
+Cameron Brown,Shaw-Jackson,11490.75,2330.7809330628806,1,0
+Jacob Gutierrez,Parrish LLC,11338.94,1820.0545746388443,1,0
+Caitlin Johnston,Yang Ltd,11245.38,1673.419642857143,1,0
+Monica Graham,Anderson Group,13987.59,2506.7365591397847,1,0
+Andrew Gates,"Conner, Brown and Johnson",12810.16,5796.4524886877825,1,0
+Alyssa Pitts,"Smith, Anderson and Reyes",10976.03,2439.117777777778,1,0
+Robert Rowe,Woods-Durham,7737.57,1846.6754176610975,0,0
+Keith Perez,Jensen-Smith,7748.34,1844.8428571428572,0,0
+Benjamin Davenport,Morris Group,8270.52,1605.926213592233,0,0
+Joshua Turner,Neal Inc,11715.72,2476.8964059196614,1,0
+Mathew Rivera,Zamora-Cherry,9219.4,1559.9661590524533,0,0
+Richard Underwood,Gamble Ltd,5347.74,951.5551601423487,0,0
+Cathy Carney,Carr and Sons,9261.41,2362.604591836735,0,0
+John Harris,Barrett-Carrillo,11789.33,2557.338394793926,1,0
+John Walter,"Kennedy, Flores and Morris",14023.22,4018.1146131805153,1,0
+Michael Lopez,"May, King and Murray",9993.5,1514.1666666666667,0,0
+Erik Martinez,Martinez-Roberts,6535.91,1353.1904761904761,0,0
+Sally Velazquez,"Patterson, Clark and Garrison",12835.19,2359.4099264705883,1,0
+Thomas Spears,"Chandler, Rivera and Fleming",11654.34,2303.229249011858,1,0
+Robin Sanchez,"Arellano, Smith and Lang",12200.96,2595.9489361702126,1,0
+Janet Hayden,"Bishop, Edwards and Webb",12813.91,5316.9751037344395,1,0
+Francisco Moore,Carrillo-Potts,10345.19,2137.4359504132235,1,0
+Tony Boone,Lopez-Nelson,8232.11,1203.5248538011697,0,0
+Phillip Spears,Welch-Houston,14838.84,2898.2109375,1,0
+Brandon Ballard,Graham-Allen,9541.45,1577.099173553719,0,0
+Christopher Johnson,Garcia-Moore,7424.11,1537.0828157349895,0,0
+Brian Torres,Johnson Group,7062.59,1548.8135964912283,0,0
+Cheryl Hayes,"Hill, Roberts and Melendez",10776.82,2113.1019607843136,1,0
+Steven Mendoza,Caldwell-Vargas,13247.31,3806.698275862069,1,0
+Randy Hill,Johnston Group,8610.43,1694.966535433071,0,0
+Beth Fitzgerald,"Gonzalez, Gilbert and Wall",8863.36,1395.804724409449,0,0
+Angela Ross,Miller-Ramirez,13574.53,2385.6818980667836,1,0
+Teresa Higgins,Martin PLC,14216.37,7854.348066298343,1,0
+Andrew Hester,Woodward-Bruce,11555.21,2596.6764044943816,1,0
+Laura Williams,Mcneil-Hayes,5720.98,862.892911010558,0,0
+Vanessa Hodge,Li Ltd,8370.15,973.2732558139535,0,0
+Amy Stanley,Johnson-Nelson,9060.28,1830.359595959596,0,0
+Brenda Ruiz,Avery Inc,7193.84,1156.5659163987139,0,0
+William Krause,"Hall, Hernandez and Palmer",11225.96,1905.9354838709678,1,0
+David Bowers,"Anthony, Walter and Moore",12893.19,2513.292397660819,1,0
+David Grant,"Bryan, Small and Meyer",13896.99,3262.2042253521126,1,0
+Dominique Schneider,Ford LLC,12378.57,3064.0024752475247,1,0
+Martin Avila,Arnold-Mitchell,11768.71,1886.0112179487178,1,0
+Dean Beck,Wade-Parker,8011.38,1497.4542056074768,0,0
+Kevin Powell,Carroll Ltd,16955.76,2408.488636363636,1,0
+John Barber,Taylor-Patel,10530.33,2543.557971014493,1,0
+Sylvia Sherman,Robinson PLC,11783.81,2236.0170777988615,1,0
+Susan Lucero,"Carpenter, Tran and Nelson",8824.84,1488.168634064081,0,0
+George Parker,"Chavez, Ross and Howard",9737.34,1883.4313346228241,0,0
+Zachary Sanchez,Dawson-Porter,8131.64,1145.3014084507042,0,0
+Tamara Williams,Tucker PLC,12264.68,2085.8299319727894,1,0
+Kathleen Marquez,"Steele, Nguyen and Lewis",3825.7,893.8551401869158,0,0
+Carrie Williams,Tucker Inc,11597.38,3361.5594202898546,1,0
+Joel Johnson,Jenkins Group,5977.46,1190.7290836653387,0,0
+Joshua Cooper,Patel-Frederick,9608.45,1653.7779690189332,0,0
+Amber Evans,Weiss-Kelly,10348.37,1352.7281045751633,1,0
+John Hawkins,Smith Ltd,13135.26,2492.459203036053,1,0
+Scott Ingram,Carlson-Johnson,12760.01,3297.160206718346,1,0
+Steven Blankenship,Baker-Rios,9848.4,1463.3580980683505,0,0
+Bailey Carroll,Lutz Inc,11517.19,1380.9580335731416,1,0
+Barbara Watkins,"Benitez, Durham and Lee",8316.89,2310.247222222222,0,0
+James Wallace,"Williams, Huffman and Gibson",7762.73,1665.821888412017,0,0
+Joshua Brown DVM,"Shaw, Williams and Andrade",13510.96,2114.3912363067293,1,0
+Whitney Kennedy,Bates-Underwood,10442.37,1871.3924731182797,1,0
+David Allen,Smith PLC,10550.87,1844.5576923076926,1,0
+Joshua Brown,Wang and Sons,5304.6,1002.7599243856333,0,0
+Cristian Sanchez,Thornton and Sons,10157.21,1654.2687296416937,1,0
+Stephanie Martinez,"Nash, Grant and Chen",12975.35,2902.762863534676,1,0
+Christine Jenkins,"English, King and Green",6574.25,1063.794498381877,0,0
+Michelle Davis,Watts-Kennedy,12638.51,2522.6566866267467,1,0
+Adam Porter,Anthony-Wood,10746.37,2546.5331753554506,1,0
+David Murray,"Lawson, Lee and Robertson",12873.63,2246.706806282722,1,0
+Cynthia Wood,"Washington, Mcdaniel and Lambert",12681.35,3446.0190217391305,1,0
+Kenneth Johns,Campbell-Moore,7730.53,1458.590566037736,0,0
+Jason Dickson,Ayers Ltd,8603.6,1335.9627329192547,0,0
+Johnny Jones,Taylor Group,8218.63,1392.98813559322,0,0
+Rodney Miller,"Leonard, Martinez and Bush",9401.99,1139.6351515151514,0,0
+Tracy Jones,"Thompson, Bailey and Hernandez",6127.84,1452.094786729858,0,0
+Greg Swanson,Jackson-Garcia,11794.91,1866.2832278481012,1,0
+Bradley Bennett,"Fisher, Moore and Miles",8143.38,3084.613636363636,0,0
+Michael Anderson,"Matthews, Burns and Miller",11873.76,1826.7323076923078,1,0
+Katherine Sandoval,"Monroe, Ferguson and White",11254.38,2269.0282258064512,1,0
+James Hensley,Leblanc-Torres,8951.42,2167.414043583535,0,0
+Christopher Beasley,Harris Inc,8662.18,1184.9767441860465,0,0
+Kayla Lopez,Castro PLC,8427.12,1928.4027459954234,0,0
+Jonathan Ali,"Osborne, Bailey and Lam",11555.42,2377.6584362139915,1,0
+Kenneth Wilkerson,"Aguilar, Kelly and Fuentes",11670.32,2118.0254083484574,1,0
+Alex Banks,Jones-Meyers,8918.52,2463.6795580110497,0,0
+Brendan Higgins,Ballard-Allen,13976.64,2708.6511627906975,1,0
+Monique Neal,Moreno-Jacobs,6498.85,1025.0552050473186,0,0
+Kristen Bishop,Underwood-Alvarado,9303.36,2220.3723150357996,0,0
+Amber Martin,Kelly-Greene,8083.76,1698.2689075630253,0,0
+Eric Terry,White-Thomas,16371.42,4263.390625,1,0
+Troy Ochoa,Roberts-Schaefer,5756.12,975.6135593220338,0,0
+Michael Colon,Guzman Group,9574.64,2573.827956989247,0,0
+Charles Mcgrath,Adams-Gibbs,6623.97,1226.661111111111,0,0
+Zachary Johnson,Johnson-Conley,8670.98,2173.177944862155,0,0
+Jennifer Bradley,"Huff, Rowland and Taylor",10399.19,2051.122287968442,1,0
+Kenneth Sanchez,Kelly Ltd,12542.76,2493.5904572564614,1,0
+Colleen Morgan,"Macias, Mcpherson and Rowe",11832.86,1968.8618968386024,1,0
+Jay Hunter,Ayers-White,12249.96,4138.5,1,0
+Joshua Lang,Simmons and Sons,11695.04,2073.58865248227,1,0
+Krista Ashley,Evans and Sons,9000.05,1610.0268336314848,0,0
+James Stevens,Sims-Cole,12400.33,2393.8861003861007,1,0
+Megan Edwards,Sanchez LLC,13473.35,3508.6848958333335,1,0
+Vanessa Romero,"Smith, Wilson and Reeves",12227.39,1892.7848297213623,1,0
+Austin Branch,Daniels PLC,10788.67,2166.3995983935743,1,0
+Taylor Brown,"Villanueva, Woods and Johnson",10076.71,1550.2630769230768,1,0
+William Pearson,Hernandez-Montgomery,11204.23,3052.9237057220707,1,0
+Heidi Butler,Gardner PLC,14425.74,2440.903553299492,1,0
+John Williams,"Parker, Salas and Martinez",9988.68,1836.1544117647059,0,0
+Gina Johnson,Nguyen-Pratt,8261.89,1122.539402173913,0,0
+Brittany Walker,Trevino LLC,9779.12,1660.2920203735146,0,0
+Lauren Campos,Cannon Inc,10328.42,2017.26953125,1,0
+Jennifer Garcia,Williams LLC,12913.55,2730.1374207188155,1,0
+Mary Allen,"Alvarado, Davis and Johnson",7189.31,1046.4788937409025,0,0
+Ethan Cordova,Scott PLC,18026.01,4718.850785340314,1,0
+Anthony Molina,"Brown, Johnson and Fowler",8939.61,1969.0770925110132,0,0
+David Compton,Larsen PLC,11294.45,5204.815668202766,1,0
+Garrett Walker,Hunt-Jarvis,8271.02,1950.7122641509434,0,0
+Benjamin Richard,"Johns, Ross and Harris",5002.58,1094.6564551422318,0,0
+Timothy Brown,"Roberts, Delgado and Burch",11187.93,2260.1878787878786,1,0
+Beth Barnes,"Allen, Parker and Washington",9764.39,1619.3018242122719,0,0
+Patricia Combs,Mcintosh LLC,8917.57,2083.5443925233644,0,0
+Brian Hill,"Lee, Valencia and Wood",9499.3,1394.9045521292217,0,0
+Nathaniel Sanchez,"Gutierrez, Gray and Morris",8502.52,1417.0866666666668,0,0
+Tammy Pope,"Hays, Henson and Shelton",9576.07,1366.058487874465,0,0
+Denise Watkins,Price-Webb,9451.03,1849.5166340508806,0,0
+Mrs. Elizabeth Salas,Hall-Berger,9722.23,1625.7909698996655,0,0
+Jessica Morales,Barrera-Hamilton,11227.48,2201.4666666666667,1,0
+Mark Murphy,Moore-Rios,10718.97,1867.4163763066201,1,0
+Deborah Morgan,"Wright, Lambert and Mcknight",11799.72,3933.24,1,0
+Kiara Vasquez,"Gonzales, Fuller and Cole",13074.81,2799.745182012848,1,0
+Zachary Howard,"Peterson, Morgan and Wilson",9000.36,2179.26392251816,0,0
+Vanessa Myers,Welch-Larsen,13731.45,1684.840490797546,1,0
+Beverly Hall,"Johnson, Ingram and Hart",8556.73,2032.477434679335,0,0
+Kristin Williams,Warner Group,12410.67,2027.8872549019607,1,0
+Mrs. Sherri Zhang,"Rodriguez, Acosta and Guerra",11316.41,2387.428270042194,1,0
+Charles Schultz,Vargas and Sons,13035.91,2365.86388384755,1,0
+Manuel Williams,Jackson Ltd,5695.21,1389.0756097560977,0,0
+Kevin Hardy,Rice PLC,6411.25,2273.4929078014184,0,0
+Ann Johnson,Walker Ltd,9091.99,1554.1863247863248,0,0
+David Anderson,Smith LLC,11680.91,1839.5133858267718,1,0
+Nicholas Porter,Thompson-Savage,8841.3,1454.1611842105262,0,0
+Jose Gutierrez,"Smith, Phillips and Smith",7985.76,2294.7586206896553,0,0
+Sarah Burns,Frey-Burke,11814.59,2005.8726655348048,1,0
+Dana Bailey,"Gibson, Frost and Rivera",7077.34,1263.8107142857143,0,0
+Diana Jackson,Stephens-Chavez,9879.37,2782.9211267605638,0,0
+Scott Love,Williams-Johnson,11128.95,2173.623046875,1,0
+Doris Zimmerman,Mitchell-Adams,11575.55,2217.538314176245,1,0
+Jeffrey Trevino,Price-Ramirez,13268.55,3384.8341836734694,1,0
+Anthony Vega,Hall Group,9351.88,2164.7870370370365,0,0
+James Owen,"Olson, Ortega and Hester",9735.41,1590.753267973856,0,0
+Aaron Meyer,"Steele, Bates and Lane",9598.03,1919.6060000000002,0,0
+Holly Hill,Shaw LLC,5805.53,1067.1930147058822,0,0
+Andrew Leonard,"Cruz, Carter and Washington",14099.03,3091.8925438596493,1,0
+Jessica Leon,Williams-Moreno,8523.04,2053.744578313253,0,0
+Amy Garcia,Barker Ltd,6406.38,2135.46,0,0
+John Nixon,French-Miller,5622.5,929.3388429752066,0,0
+Deanna Henry,"Jones, Collins and Adams",6670.37,2615.8313725490198,0,0
+Jeremy Singleton,Mckinney-Thompson,13547.39,5073.92883895131,1,0
+Kara Anderson,"Douglas, Fleming and Munoz",9182.81,1423.691472868217,0,0
+Kelly Braun,"Mosley, Tate and Blankenship",9741.19,2530.179220779221,0,0
+Amanda Wade,"Jordan, Beasley and Moore",8880.17,2220.0425,0,0
+Jason West,Santiago-Waller,13122.89,2247.070205479452,1,0
+Adam Moore,"Little, White and Davis",12659.88,2782.3912087912086,1,0
+Brandon Ortiz,Ewing Group,8286.87,1325.8992,0,0
+Cindy Marshall,Gomez-Clarke,9229.96,2528.7561643835616,0,0
+Matthew Barnes,Chavez-Howard,4863.73,940.7601547388781,0,0
+Paul Miller,Evans-Lucero,12800.82,3536.138121546961,1,0
+Natalie Hodges,Perry and Sons,9893.92,1431.8263386396527,0,0
+Ana Smith,Schneider-Smith,12056.18,2208.091575091575,1,0
+Justin Leonard,Robles-Abbott,6517.93,1191.5776965265084,0,0
+Joseph Williams,Davis Group,9315.6,1855.6972111553787,0,0
